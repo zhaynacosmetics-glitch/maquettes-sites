@@ -1,0 +1,6 @@
+dist/
+dist.zip
+__pycache__/
+# données de prospects : hors du dépôt (dossier du projet)
+generateur/prospects/*
+!generateur/prospects/exemple-demo.json

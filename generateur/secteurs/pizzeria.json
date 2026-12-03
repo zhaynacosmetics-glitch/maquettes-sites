@@ -1,0 +1,280 @@
+{
+  "metier": "Pizzeria",
+  "schema": "Restaurant",
+  "icone": "pizza",
+  "orbite": [
+    "oven",
+    "box",
+    "scooter",
+    "leaf"
+  ],
+  "rayon_km": 8,
+  "title": "{nom} — Pizzeria à {ville} · Pizzas, sur place et à emporter",
+  "description": "{nom}, pizzeria à {ville} : pizzas, sur place et à emporter. Appelez le {tel}.",
+  "topbar": "Pizzeria à {ville}",
+  "live": "Pizzeria à {ville}",
+  "h1": [
+    [
+      "Une pizza",
+      "chaude,",
+      "tout de suite."
+    ],
+    [
+      "Croustillante.",
+      "Généreuse.",
+      "Faite ici."
+    ],
+    [
+      "La pizza",
+      "qui fait",
+      "revenir."
+    ]
+  ],
+  "sous_titre": "Pizzeria à {ville} : pizzas préparées à la commande, sur place ou à emporter. Commandez en un appel.",
+  "cta2": "Commander",
+  "preuve_lieu": "À {ville}",
+  "preuve3": "🍕 Sur place &amp; à emporter",
+  "preuve_sans_avis": "Adresse de quartier à {ville}",
+  "tag1": [
+    "Commande",
+    "Par téléphone",
+    "phone"
+  ],
+  "tag2_sans_avis": [
+    "Commerce local",
+    "À {ville}"
+  ],
+  "nav": [
+    [
+      "carte",
+      "La carte"
+    ],
+    [
+      "four",
+      "Notre pâte"
+    ],
+    [
+      "zone",
+      "Accès"
+    ],
+    [
+      "avis",
+      "Avis"
+    ],
+    [
+      "contact",
+      "Commander"
+    ]
+  ],
+  "rapide": {
+    "titre": "Commander en un clic",
+    "eyebrow": "Appel direct",
+    "items": [
+      [
+        "phone",
+        "Commander"
+      ],
+      [
+        "bag",
+        "À emporter"
+      ],
+      [
+        "scooter",
+        "Livraison"
+      ],
+      [
+        "group",
+        "Grande tablée"
+      ],
+      [
+        "pin",
+        "Itinéraire",
+        "maps"
+      ],
+      [
+        "clock",
+        "Horaires",
+        "contact"
+      ]
+    ]
+  },
+  "services": {
+    "eyebrow": "La carte",
+    "h2": "Des pizzas <em>généreuses</em>, faites à la commande.",
+    "lead": "Pâte préparée sur place, bons ingrédients et cuisson maîtrisée. Demandez la pizza du moment.",
+    "items": [
+      [
+        "pizza",
+        "Pizzas classiques",
+        "Margherita, reine, quatre fromages, calzone…",
+        true,
+        "Best-sellers"
+      ],
+      [
+        "oven",
+        "Pizza du moment",
+        "Une recette spéciale qui change régulièrement."
+      ],
+      [
+        "box",
+        "À emporter",
+        "Commandez par téléphone, c'est prêt à votre arrivée."
+      ],
+      [
+        "scooter",
+        "Livraison",
+        "Demandez-nous si on livre chez vous."
+      ],
+      [
+        "leaf",
+        "Salades & desserts",
+        "Pour compléter le repas."
+      ],
+      [
+        "group",
+        "Commandes groupées",
+        "Soirées, anniversaires, repas d'équipe."
+      ]
+    ]
+  },
+  "atout": {
+    "id": "four",
+    "eyebrow": "Notre pâte",
+    "h2": "Tout commence par <em>une bonne pâte.</em>",
+    "lead": "Une pâte qui repose, des ingrédients choisis, une cuisson à la bonne température : c'est ce qui fait une vraie bonne pizza.",
+    "points": [
+      [
+        "Pâte maison",
+        "Préparée chaque jour sur place."
+      ],
+      [
+        "Bons ingrédients",
+        "Fromage, sauce tomate et garnitures généreuses."
+      ],
+      [
+        "Cuite à la minute",
+        "Croustillante dehors, moelleuse dedans."
+      ]
+    ],
+    "cta": "Commander maintenant",
+    "ping": "SORT DU FOUR"
+  },
+  "etapes": {
+    "h2": "Commander, <em>c'est simple.</em>",
+    "items": [
+      [
+        "Vous appelez",
+        "Ou envoyez-nous un SMS."
+      ],
+      [
+        "On prépare",
+        "Votre pizza est faite à la commande."
+      ],
+      [
+        "Vous récupérez",
+        "Ou on vous livre selon la zone."
+      ],
+      [
+        "Bon appétit",
+        "Il ne reste plus qu'à savourer."
+      ]
+    ]
+  },
+  "zone": {
+    "eyebrow": "Nous trouver",
+    "h2": "À <em>{ville}</em>, tout près de chez vous.",
+    "lead": "Au cœur de {ville}, facile d'accès. Cliquez sur « Itinéraire » pour venir jusqu'à nous."
+  },
+  "pourquoi_h2": "La pizzeria du <em>quartier.</em>",
+  "pourquoi": [
+    [
+      "★",
+      "Clients ravis",
+      "Des habitués qui reviennent."
+    ],
+    [
+      "1",
+      "Appel suffit",
+      "Pour commander."
+    ],
+    [
+      "📍",
+      "Commerce de quartier",
+      "À {ville}, facile à trouver."
+    ],
+    [
+      "☎",
+      "Joignable",
+      "Un numéro direct : {tel}."
+    ]
+  ],
+  "faq": [
+    [
+      "Peut-on commander par téléphone ?",
+      "Oui, appelez le {tel} : votre pizza est prête à votre arrivée."
+    ],
+    [
+      "Livrez-vous ?",
+      "Demandez-nous, selon votre adresse."
+    ],
+    [
+      "Proposez-vous des grandes commandes ?",
+      "Oui, prévenez-nous un peu à l'avance."
+    ],
+    [
+      "Où êtes-vous situés ?",
+      "À {ville}. Le lien « Itinéraire » vous guide jusqu'à nous."
+    ]
+  ],
+  "contact": {
+    "cta2": "Commander",
+    "h2": "Une petite faim ? <em style=\"color:var(--cyan)\">Commandez.</em>",
+    "lead": "Appelez pour commander, c'est le plus rapide. Vous pouvez aussi nous envoyer votre commande par SMS.",
+    "titre_form": "Commander",
+    "besoins": [
+      "À emporter",
+      "Livraison",
+      "Sur place",
+      "Grosse commande"
+    ],
+    "delais": [
+      "Dès que possible",
+      "Ce soir",
+      "Un autre jour"
+    ],
+    "label_delai": "Quand ?",
+    "label_msg": "Votre commande",
+    "exemple": "Ex. : 2 reines, 1 quatre fromages, vers 20 h…"
+  },
+  "pied": "Pizzeria à {ville} : pizzas sur place, à emporter, commandes par téléphone.",
+  "horaires": "Horaires à confirmer<br>Appelez-nous",
+  "mbar2": "Commander",
+  "palettes": [
+    [
+      "2a1410",
+      "c8321e",
+      "8fcf6a",
+      "e85d04",
+      "fbf6ee"
+    ],
+    [
+      "16261c",
+      "2f8f46",
+      "ff5a3c",
+      "e63946",
+      "f6f8f2"
+    ],
+    [
+      "1f1b18",
+      "b5451b",
+      "ffcf70",
+      "d62828",
+      "faf5ec"
+    ]
+  ],
+  "police": {
+    "nom": "Bricolage Grotesque",
+    "google": "Bricolage+Grotesque:opsz,wght@12..96,600..800",
+    "css": "h1,h2,h3,.logo-txt{font-stretch:normal}"
+  }
+}

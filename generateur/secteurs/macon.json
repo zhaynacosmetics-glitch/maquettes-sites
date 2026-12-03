@@ -1,0 +1,278 @@
+{
+  "metier": "Maçon",
+  "schema": "GeneralContractor",
+  "icone": "wall",
+  "orbite": [
+    "trowel",
+    "houseext",
+    "slab",
+    "stairs"
+  ],
+  "rayon_km": 30,
+  "title": "{nom} — Maçon à {ville} · Construction, rénovation, extension",
+  "description": "{nom}, maçon à {ville} : construction, rénovation, extension. Devis gratuit au {tel}.",
+  "topbar": "Maçon à {ville} et alentours · devis rapide",
+  "live": "Maçon à {ville} · appel direct",
+  "h1": [
+    [
+      "Votre projet",
+      "de maçonnerie.",
+      "Solide."
+    ],
+    [
+      "Bâtir,",
+      "rénover,",
+      "agrandir."
+    ],
+    [
+      "Votre maçon",
+      "à {ville}.",
+      "Du solide."
+    ]
+  ],
+  "sous_titre": "Maçon à {ville} et dans les environs : construction, extension, rénovation, murs, dalles, terrasses et petits travaux.",
+  "cta2": "Demander un devis",
+  "preuve_lieu": "Basé à {ville}",
+  "preuve3": "🛠️ Particuliers &amp; professionnels",
+  "preuve_sans_avis": "Artisan de confiance",
+  "tag1": [
+    "Devis rapide",
+    "Par téléphone",
+    "clock"
+  ],
+  "tag2_sans_avis": [
+    "Artisan local",
+    "À {ville}"
+  ],
+  "nav": [
+    [
+      "services",
+      "Services"
+    ],
+    [
+      "renovation",
+      "Rénovation"
+    ],
+    [
+      "zone",
+      "Zone"
+    ],
+    [
+      "avis",
+      "Avis"
+    ],
+    [
+      "contact",
+      "Devis"
+    ]
+  ],
+  "rapide": {
+    "titre": "Votre projet en un clic",
+    "eyebrow": "Appel direct",
+    "items": [
+      [
+        "houseext",
+        "Extension"
+      ],
+      [
+        "wall",
+        "Mur & muret"
+      ],
+      [
+        "slab",
+        "Dalle & chape"
+      ],
+      [
+        "terrace",
+        "Terrasse"
+      ],
+      [
+        "crack",
+        "Fissures"
+      ],
+      [
+        "stairs",
+        "Escalier"
+      ]
+    ]
+  },
+  "services": {
+    "eyebrow": "Nos services",
+    "h2": "Du gros œuvre aux <em>finitions</em>, un seul maçon.",
+    "lead": "Construction neuve, agrandissement ou petite réparation : on s'occupe de votre chantier de A à Z.",
+    "items": [
+      [
+        "houseext",
+        "Extension & agrandissement",
+        "Pièce en plus, garage, surélévation : on construit dans les règles.",
+        true,
+        ""
+      ],
+      [
+        "wall",
+        "Murs & murets",
+        "Murs de clôture, murets, cloisons en parpaing ou en pierre."
+      ],
+      [
+        "slab",
+        "Dalles & chapes",
+        "Dalle béton, chape, fondations et terrassement."
+      ],
+      [
+        "terrace",
+        "Terrasses",
+        "Terrasse béton, carrelée ou en pierre, avec escaliers et bordures."
+      ],
+      [
+        "crack",
+        "Rénovation & fissures",
+        "Reprise de fissures, enduits, ouvertures dans les murs porteurs."
+      ],
+      [
+        "stairs",
+        "Escaliers & allées",
+        "Escaliers extérieurs, allées, bordures et pavage."
+      ]
+    ]
+  },
+  "atout": {
+    "id": "renovation",
+    "eyebrow": "Rénovation",
+    "h2": "Une maison qui vieillit ? On la <em>remet d'aplomb.</em>",
+    "lead": "Fissures, mur qui penche, enduit qui tombe : mieux vaut agir tôt. On regarde, on vous explique, puis on répare durablement.",
+    "points": [
+      [
+        "Visite sur place",
+        "On mesure et on regarde l'état réel avant de chiffrer."
+      ],
+      [
+        "Travaux propres",
+        "Chantier protégé, gravats évacués."
+      ],
+      [
+        "Finitions soignées",
+        "Enduits et joints faits pour durer."
+      ]
+    ],
+    "cta": "J'ai un projet, j'appelle",
+    "ping": "FISSURE"
+  },
+  "etapes": {
+    "h2": "Un appel, et on s'occupe <em>de tout.</em>",
+    "items": [
+      [
+        "Vous appelez",
+        "Parlez-nous de votre projet."
+      ],
+      [
+        "On passe voir",
+        "Visite sur place à {ville} et alentour."
+      ],
+      [
+        "Devis clair",
+        "On vous explique les travaux et le prix avant de commencer."
+      ],
+      [
+        "C'est construit",
+        "Chantier propre, finitions vérifiées ensemble."
+      ]
+    ]
+  },
+  "zone": {
+    "eyebrow": "Zone d'intervention",
+    "h2": "{ville} et <em>{rayon} km</em> autour.",
+    "lead": "Basé à {ville}, {nom} intervient dans toutes les communes voisines."
+  },
+  "pourquoi_h2": "Un artisan local, <em>du devis à la finition.</em>",
+  "pourquoi": [
+    [
+      "1",
+      "Seul interlocuteur",
+      "Vous parlez directement à l'artisan qui fait le chantier."
+    ],
+    [
+      "★",
+      "Clients satisfaits",
+      "Des clients qui recommandent notre travail."
+    ],
+    [
+      "{rayon} km",
+      "Artisan du coin",
+      "Basé à {ville}, on se déplace chez vous."
+    ],
+    [
+      "☎",
+      "Joignable",
+      "Un numéro direct : {tel}."
+    ]
+  ],
+  "faq": [
+    [
+      "Faites-vous des devis ?",
+      "Oui. Appelez le {tel} ou envoyez votre demande par SMS."
+    ],
+    [
+      "Dans quelles communes travaillez-vous ?",
+      "À {ville} et dans un rayon d'environ {rayon} km."
+    ],
+    [
+      "Faites-vous les petits travaux ?",
+      "Oui, du muret à l'extension complète."
+    ],
+    [
+      "Gérez-vous l'évacuation des gravats ?",
+      "Oui, le chantier est rendu propre."
+    ]
+  ],
+  "contact": {
+    "h2": "Un projet ? <em style=\"color:var(--cyan)\">Parlons-en.</em>",
+    "lead": "Appelez directement ou envoyez votre demande par SMS en 30 secondes : on vous rappelle.",
+    "titre_form": "Demande de devis",
+    "besoins": [
+      "Extension",
+      "Mur / muret",
+      "Dalle",
+      "Terrasse",
+      "Rénovation",
+      "Autre"
+    ],
+    "delais": [
+      "Rapidement",
+      "Dans le mois",
+      "Pas pressé"
+    ],
+    "label_msg": "Décrivez votre projet",
+    "exemple": "Ex. : je voudrais un muret de 15 m le long du jardin…"
+  },
+  "pied": "Maçon à {ville} : construction, extension, murs, dalles, terrasses, rénovation.",
+  "horaires": "Du lundi au vendredi<br>Devis le samedi sur rendez-vous",
+  "mbar2": "Devis",
+  "palettes": [
+    [
+      "2b2420",
+      "a0522d",
+      "e8b27a",
+      "d9481c",
+      "f7f3ef"
+    ],
+    [
+      "24272a",
+      "8a5a3b",
+      "d9b38c",
+      "e0611f",
+      "f4f3f1"
+    ],
+    [
+      "2f2a24",
+      "6b7f3a",
+      "d6c08f",
+      "c9541e",
+      "f6f4ee"
+    ]
+  ],
+  "police": {
+    "nom": "Barlow Condensed",
+    "google": "Barlow+Condensed:wght@600;700;800",
+    "css": "h1,h2,h3,.logo-txt{font-stretch:normal;letter-spacing:.005em}.hero h1{font-size:clamp(3rem,7.4vw,6.4rem)}"
+  }
+}

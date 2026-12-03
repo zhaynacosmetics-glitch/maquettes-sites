@@ -1,0 +1,283 @@
+{
+  "metier": "Boulangerie",
+  "schema": "Bakery",
+  "icone": "baguette",
+  "orbite": [
+    "croissant",
+    "cake",
+    "wheat",
+    "coffee"
+  ],
+  "rayon_km": 8,
+  "title": "{nom} — Boulangerie à {ville} · Pain, viennoiseries, pâtisseries",
+  "description": "{nom}, boulangerie à {ville} : pain, viennoiseries, pâtisseries. Appelez le {tel}.",
+  "topbar": "Boulangerie à {ville}",
+  "live": "Boulangerie à {ville}",
+  "h1": [
+    [
+      "Du bon pain,",
+      "tous",
+      "les matins."
+    ],
+    [
+      "Croustillant",
+      "dehors,",
+      "moelleux dedans."
+    ],
+    [
+      "Votre boulangerie",
+      "à {ville}.",
+      "Artisanale."
+    ]
+  ],
+  "sous_titre": "Boulangerie à {ville} : pains, viennoiseries, pâtisseries et snacking, préparés chaque jour. Commandez vos gâteaux en un appel.",
+  "cta2": "Commander",
+  "preuve_lieu": "À {ville}",
+  "preuve3": "🥖 Fait chaque jour",
+  "preuve_sans_avis": "Adresse de quartier à {ville}",
+  "tag1": [
+    "Commandes",
+    "Gâteaux sur demande",
+    "cake"
+  ],
+  "tag2_sans_avis": [
+    "Commerce local",
+    "À {ville}"
+  ],
+  "nav": [
+    [
+      "produits",
+      "Nos produits"
+    ],
+    [
+      "fournil",
+      "Le fournil"
+    ],
+    [
+      "zone",
+      "Accès"
+    ],
+    [
+      "avis",
+      "Avis"
+    ],
+    [
+      "contact",
+      "Commander"
+    ]
+  ],
+  "rapide": {
+    "titre": "En un clic",
+    "eyebrow": "Appel direct",
+    "items": [
+      [
+        "cake",
+        "Commander un gâteau"
+      ],
+      [
+        "baguette",
+        "Réserver du pain"
+      ],
+      [
+        "sandwich",
+        "Plateau repas"
+      ],
+      [
+        "pin",
+        "Itinéraire",
+        "maps"
+      ],
+      [
+        "clock",
+        "Horaires",
+        "contact"
+      ],
+      [
+        "chat",
+        "Nous écrire",
+        "contact"
+      ]
+    ]
+  },
+  "services": {
+    "eyebrow": "Nos produits",
+    "h2": "Du <em>fournil</em> à votre table, chaque jour.",
+    "lead": "Pains, viennoiseries, pâtisseries et snacking du midi : tout est préparé ici.",
+    "items": [
+      [
+        "baguette",
+        "Pains",
+        "Baguettes, pains de tradition et pains spéciaux.",
+        true,
+        "Chaque jour"
+      ],
+      [
+        "croissant",
+        "Viennoiseries",
+        "Croissants, pains au chocolat, brioches."
+      ],
+      [
+        "cake",
+        "Pâtisseries",
+        "Gâteaux, tartes et entremets."
+      ],
+      [
+        "sandwich",
+        "Snacking",
+        "Sandwichs, quiches et formules du midi."
+      ],
+      [
+        "gift",
+        "Commandes",
+        "Gâteaux d'anniversaire et grandes commandes."
+      ],
+      [
+        "coffee",
+        "Café",
+        "Un café avec votre viennoiserie."
+      ]
+    ]
+  },
+  "atout": {
+    "id": "fournil",
+    "eyebrow": "Le fournil",
+    "h2": "Le bon pain, <em>ça prend du temps.</em>",
+    "lead": "Des farines choisies, une pâte qui repose et une cuisson maîtrisée : c'est le travail du boulanger, chaque matin.",
+    "points": [
+      [
+        "Fait sur place",
+        "Pétri et cuit dans notre fournil."
+      ],
+      [
+        "Farines choisies",
+        "Pour le goût et la conservation."
+      ],
+      [
+        "Plusieurs fournées",
+        "Du pain frais tout au long de la journée."
+      ]
+    ],
+    "cta": "Commander un gâteau",
+    "ping": "SORT DU FOUR"
+  },
+  "etapes": {
+    "h2": "Commander, <em>c'est simple.</em>",
+    "items": [
+      [
+        "Vous appelez",
+        "Ou envoyez-nous un SMS."
+      ],
+      [
+        "On note",
+        "Le produit, la taille, la date."
+      ],
+      [
+        "On prépare",
+        "Fait le jour même."
+      ],
+      [
+        "Vous récupérez",
+        "À l'heure convenue."
+      ]
+    ]
+  },
+  "zone": {
+    "eyebrow": "Nous trouver",
+    "h2": "À <em>{ville}</em>, tout près de chez vous.",
+    "lead": "Au cœur de {ville}, facile d'accès. Cliquez sur « Itinéraire » pour venir jusqu'à nous."
+  },
+  "pourquoi_h2": "La boulangerie du <em>quartier.</em>",
+  "pourquoi": [
+    [
+      "★",
+      "Clients ravis",
+      "Des habitués chaque matin."
+    ],
+    [
+      "1",
+      "Appel suffit",
+      "Pour commander un gâteau."
+    ],
+    [
+      "🥐",
+      "Chaque jour",
+      "Plusieurs fournées."
+    ],
+    [
+      "📍",
+      "Commerce de quartier",
+      "À {ville}, facile à trouver."
+    ]
+  ],
+  "faq": [
+    [
+      "Peut-on commander un gâteau ?",
+      "Oui, appelez le {tel} quelques jours avant."
+    ],
+    [
+      "Peut-on réserver du pain ?",
+      "Oui, pour une grosse quantité, prévenez-nous la veille."
+    ],
+    [
+      "Faites-vous des plateaux ?",
+      "Oui, pour vos réunions et événements."
+    ],
+    [
+      "Où êtes-vous situés ?",
+      "À {ville}. Le lien « Itinéraire » vous guide jusqu'à nous."
+    ]
+  ],
+  "contact": {
+    "cta2": "Commander",
+    "h2": "Une commande ? <em style=\"color:var(--cyan)\">On s'en occupe.</em>",
+    "lead": "Appelez pour commander, c'est le plus simple. Vous pouvez aussi nous envoyer votre demande par SMS.",
+    "titre_form": "Passer commande",
+    "besoins": [
+      "Gâteau",
+      "Pain",
+      "Viennoiseries",
+      "Plateau repas",
+      "Autre"
+    ],
+    "delais": [
+      "Demain",
+      "Cette semaine",
+      "Plus tard"
+    ],
+    "label_delai": "Pour quand ?",
+    "label_msg": "Votre commande",
+    "exemple": "Ex. : fraisier pour 8 personnes, samedi 11 h…"
+  },
+  "pied": "Boulangerie à {ville} : pains, viennoiseries, pâtisseries, commandes.",
+  "horaires": "Horaires à confirmer<br>Appelez-nous",
+  "mbar2": "Commander",
+  "palettes": [
+    [
+      "3a2614",
+      "b8742a",
+      "f3c98b",
+      "d9541e",
+      "fbf6ee"
+    ],
+    [
+      "2a2320",
+      "9a6b3f",
+      "e8cfa8",
+      "c2492b",
+      "f8f4ec"
+    ],
+    [
+      "1f2a35",
+      "c08a3e",
+      "f1d2a0",
+      "d1603d",
+      "f7f4ef"
+    ]
+  ],
+  "police": {
+    "nom": "Young Serif",
+    "google": "Young+Serif",
+    "secours": "Georgia,serif",
+    "css": "h1,h2,h3,.logo-txt,.why strong,.score .big,.step .n{font-weight:400!important;font-stretch:normal}.hero h1{text-transform:none;font-size:clamp(2.5rem,5.8vw,5rem)}"
+  }
+}

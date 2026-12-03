@@ -1,0 +1,288 @@
+{
+  "metier": "Garage",
+  "schema": "AutoRepair",
+  "icone": "car",
+  "orbite": [
+    "wrench",
+    "tire",
+    "oil",
+    "diag"
+  ],
+  "rayon_km": 10,
+  "title": "{nom} — Garage à {ville} · Entretien, réparation, pneus",
+  "description": "{nom}, garage à {ville} : entretien, réparation, pneus. Appelez le {tel}.",
+  "topbar": "Garage à {ville}",
+  "live": "Garage à {ville}",
+  "h1": [
+    [
+      "Votre voiture",
+      "entre",
+      "de bonnes mains."
+    ],
+    [
+      "Entretien.",
+      "Réparation.",
+      "Sans surprise."
+    ],
+    [
+      "Votre garage",
+      "à {ville}.",
+      "De confiance."
+    ]
+  ],
+  "sous_titre": "Garage à {ville} : entretien, vidange, freins, pneus, diagnostic et réparation toutes marques. Prenez rendez-vous en un appel.",
+  "cta2": "Prendre rendez-vous",
+  "preuve_lieu": "À {ville}",
+  "preuve3": "🚗 Toutes marques",
+  "preuve_sans_avis": "Adresse de quartier à {ville}",
+  "tag1": [
+    "Rendez-vous",
+    "Rapide",
+    "calendar"
+  ],
+  "tag2_sans_avis": [
+    "Commerce local",
+    "À {ville}"
+  ],
+  "nav": [
+    [
+      "services",
+      "Services"
+    ],
+    [
+      "diagnostic",
+      "Diagnostic"
+    ],
+    [
+      "zone",
+      "Accès"
+    ],
+    [
+      "avis",
+      "Avis"
+    ],
+    [
+      "contact",
+      "Rendez-vous"
+    ]
+  ],
+  "rapide": {
+    "titre": "Votre besoin en un clic",
+    "eyebrow": "Appel direct",
+    "items": [
+      [
+        "oil",
+        "Vidange"
+      ],
+      [
+        "brake",
+        "Freins"
+      ],
+      [
+        "tire",
+        "Pneus"
+      ],
+      [
+        "diag",
+        "Voyant allumé"
+      ],
+      [
+        "snow",
+        "Climatisation"
+      ],
+      [
+        "battery",
+        "Batterie"
+      ]
+    ]
+  },
+  "services": {
+    "eyebrow": "Nos services",
+    "h2": "Tout l'entretien de votre voiture, <em>toutes marques.</em>",
+    "lead": "Entretien courant, réparation, pneus et diagnostic électronique : un seul garage pour tout.",
+    "items": [
+      [
+        "wrench",
+        "Entretien & révision",
+        "Révision constructeur, vidange, filtres, niveaux.",
+        true,
+        "Toutes marques"
+      ],
+      [
+        "brake",
+        "Freinage",
+        "Plaquettes, disques, liquide de frein."
+      ],
+      [
+        "tire",
+        "Pneus",
+        "Montage, équilibrage, parallélisme."
+      ],
+      [
+        "diag",
+        "Diagnostic",
+        "Lecture des codes défaut et recherche de panne."
+      ],
+      [
+        "snow",
+        "Climatisation",
+        "Recharge et contrôle de la clim."
+      ],
+      [
+        "battery",
+        "Batterie & démarrage",
+        "Test et remplacement de batterie."
+      ],
+      [
+        "car",
+        "Préparation contrôle technique",
+        "On vérifie avant le passage."
+      ],
+      [
+        "key",
+        "Embrayage & distribution",
+        "Réparations mécaniques plus lourdes."
+      ]
+    ]
+  },
+  "atout": {
+    "id": "diagnostic",
+    "eyebrow": "Diagnostic",
+    "h2": "Un voyant allumé ? <em>On trouve la panne.</em>",
+    "lead": "Bruit bizarre, voyant orange, perte de puissance : on branche la valise, on cherche la cause et on vous explique avant de réparer.",
+    "points": [
+      [
+        "Valise de diagnostic",
+        "Lecture des défauts sur toutes marques."
+      ],
+      [
+        "Explication claire",
+        "On vous montre ce qui ne va pas."
+      ],
+      [
+        "Devis avant travaux",
+        "Vous décidez, sans surprise."
+      ]
+    ],
+    "cta": "Prendre rendez-vous",
+    "ping": "DIAGNOSTIC"
+  },
+  "etapes": {
+    "h2": "Un appel, et on s'occupe <em>de tout.</em>",
+    "items": [
+      [
+        "Vous appelez",
+        "Décrivez le problème ou l'entretien."
+      ],
+      [
+        "On fixe un créneau",
+        "Rapidement, selon vos besoins."
+      ],
+      [
+        "Devis clair",
+        "Prix annoncé avant les travaux."
+      ],
+      [
+        "Vous repartez",
+        "Voiture vérifiée et prête."
+      ]
+    ]
+  },
+  "zone": {
+    "eyebrow": "Nous trouver",
+    "h2": "À <em>{ville}</em>, tout près de chez vous.",
+    "lead": "À {ville}, facile d'accès. Cliquez sur « Itinéraire » pour venir jusqu'à nous."
+  },
+  "pourquoi_h2": "Un garage <em>de confiance.</em>",
+  "pourquoi": [
+    [
+      "★",
+      "Clients satisfaits",
+      "Des clients qui reviennent."
+    ],
+    [
+      "🔧",
+      "Mécanicien",
+      "Qui vous explique tout."
+    ],
+    [
+      "📍",
+      "Commerce de quartier",
+      "À {ville}, facile à trouver."
+    ],
+    [
+      "☎",
+      "Joignable",
+      "Un numéro direct : {tel}."
+    ]
+  ],
+  "faq": [
+    [
+      "Faut-il prendre rendez-vous ?",
+      "C'est préférable. Appelez le {tel}."
+    ],
+    [
+      "Travaillez-vous sur toutes les marques ?",
+      "Oui, toutes marques et tous modèles."
+    ],
+    [
+      "Faites-vous un devis avant ?",
+      "Oui, toujours, avant de commencer les travaux."
+    ],
+    [
+      "Où êtes-vous situés ?",
+      "À {ville}. Le lien « Itinéraire » vous guide jusqu'à nous."
+    ]
+  ],
+  "contact": {
+    "cta2": "Prendre rendez-vous",
+    "h2": "Un souci ? <em style=\"color:var(--cyan)\">Parlons-en.</em>",
+    "lead": "Appelez pour prendre rendez-vous, c'est le plus rapide. Vous pouvez aussi nous envoyer votre demande par SMS.",
+    "titre_form": "Demande de rendez-vous",
+    "besoins": [
+      "Entretien",
+      "Freins",
+      "Pneus",
+      "Panne / voyant",
+      "Autre"
+    ],
+    "delais": [
+      "Urgent",
+      "Cette semaine",
+      "Pas pressé"
+    ],
+    "label_msg": "Votre véhicule et le problème",
+    "exemple": "Ex. : Clio 4 diesel, voyant moteur allumé depuis hier…"
+  },
+  "pied": "Garage à {ville} : entretien, réparation, pneus, diagnostic, toutes marques.",
+  "horaires": "Du lundi au vendredi<br>Horaires à confirmer",
+  "mbar2": "Rendez-vous",
+  "palettes": [
+    [
+      "111418",
+      "d7261e",
+      "9aa7b4",
+      "ff6a1a",
+      "f4f5f6"
+    ],
+    [
+      "0f1a24",
+      "1d5fa8",
+      "7fb2e5",
+      "e86a10",
+      "f3f6f9"
+    ],
+    [
+      "1a1c1e",
+      "2a7f62",
+      "a7d7c5",
+      "e4572e",
+      "f3f5f4"
+    ]
+  ],
+  "police": {
+    "nom": "Chakra Petch",
+    "google": "Chakra+Petch:wght@600;700",
+    "css": "h1,h2,h3,.logo-txt{font-stretch:normal}.hero h1{font-size:clamp(2.5rem,6vw,5.2rem)}"
+  }
+}

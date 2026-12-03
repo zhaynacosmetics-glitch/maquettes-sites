@@ -1,0 +1,277 @@
+{
+  "metier": "Peintre",
+  "schema": "HousePainter",
+  "icone": "roller",
+  "orbite": [
+    "brush",
+    "bucket",
+    "wallpaper",
+    "facade"
+  ],
+  "rayon_km": 30,
+  "title": "{nom} — Peintre à {ville} · Peinture intérieure, façade, papier peint",
+  "description": "{nom}, peintre à {ville} : peinture intérieure, façade, papier peint. Devis gratuit au {tel}.",
+  "topbar": "Peintre à {ville} et alentours · devis rapide",
+  "live": "Peintre à {ville} · appel direct",
+  "h1": [
+    [
+      "Des murs",
+      "comme neufs.",
+      "En quelques jours."
+    ],
+    [
+      "Repeindre",
+      "sans",
+      "se fatiguer."
+    ],
+    [
+      "Votre peintre",
+      "à {ville}.",
+      "Soigné."
+    ]
+  ],
+  "sous_titre": "Peintre à {ville} et dans les environs : peinture intérieure, plafonds, façades, papier peint et finitions soignées.",
+  "cta2": "Demander un devis",
+  "preuve_lieu": "Basé à {ville}",
+  "preuve3": "🛠️ Particuliers &amp; professionnels",
+  "preuve_sans_avis": "Artisan de confiance",
+  "tag1": [
+    "Devis rapide",
+    "Par téléphone",
+    "clock"
+  ],
+  "tag2_sans_avis": [
+    "Artisan local",
+    "À {ville}"
+  ],
+  "nav": [
+    [
+      "services",
+      "Services"
+    ],
+    [
+      "finitions",
+      "Finitions"
+    ],
+    [
+      "zone",
+      "Zone"
+    ],
+    [
+      "avis",
+      "Avis"
+    ],
+    [
+      "contact",
+      "Devis"
+    ]
+  ],
+  "rapide": {
+    "titre": "Votre projet en un clic",
+    "eyebrow": "Appel direct",
+    "items": [
+      [
+        "roller",
+        "Peinture murs"
+      ],
+      [
+        "ladder",
+        "Plafonds"
+      ],
+      [
+        "facade",
+        "Façade"
+      ],
+      [
+        "wallpaper",
+        "Papier peint"
+      ],
+      [
+        "brush",
+        "Boiseries"
+      ],
+      [
+        "sparkle",
+        "Rafraîchir un logement"
+      ]
+    ]
+  },
+  "services": {
+    "eyebrow": "Nos services",
+    "h2": "Toute la peinture, de la <em>préparation</em> à la finition.",
+    "lead": "Appartement, maison, bureau ou commerce : on prépare, on protège, on peint et on rend propre.",
+    "items": [
+      [
+        "roller",
+        "Peinture intérieure",
+        "Murs, plafonds, pièces entières : préparation et deux couches.",
+        true,
+        ""
+      ],
+      [
+        "facade",
+        "Façades",
+        "Nettoyage, réparation et peinture de façade."
+      ],
+      [
+        "wallpaper",
+        "Papier peint",
+        "Pose et dépose de papier peint et de toile de verre."
+      ],
+      [
+        "brush",
+        "Boiseries & volets",
+        "Portes, fenêtres, volets et rambardes."
+      ],
+      [
+        "ladder",
+        "Plafonds & hauteurs",
+        "Cages d'escalier et grands volumes."
+      ],
+      [
+        "sparkle",
+        "Avant location ou vente",
+        "Remise à neuf rapide d'un logement."
+      ]
+    ]
+  },
+  "atout": {
+    "id": "finitions",
+    "eyebrow": "Finitions",
+    "h2": "Le secret d'une belle peinture : <em>la préparation.</em>",
+    "lead": "Trous rebouchés, fissures traitées, murs poncés : c'est ce qui fait la différence entre une peinture qui dure et une peinture qui craquelle.",
+    "points": [
+      [
+        "Protection complète",
+        "Sols et meubles bâchés, prises protégées."
+      ],
+      [
+        "Murs préparés",
+        "Rebouchage, enduit et ponçage avant peinture."
+      ],
+      [
+        "Chantier rendu propre",
+        "Vous retrouvez une pièce prête à vivre."
+      ]
+    ],
+    "cta": "J'ai un projet, j'appelle",
+    "ping": "FINITION"
+  },
+  "etapes": {
+    "h2": "Un appel, et on s'occupe <em>de tout.</em>",
+    "items": [
+      [
+        "Vous appelez",
+        "Parlez-nous de votre projet."
+      ],
+      [
+        "On passe voir",
+        "Visite sur place à {ville} et alentour."
+      ],
+      [
+        "Devis clair",
+        "On vous explique les travaux et le prix avant de commencer."
+      ],
+      [
+        "C'est beau",
+        "On fait le tour ensemble à la fin."
+      ]
+    ]
+  },
+  "zone": {
+    "eyebrow": "Zone d'intervention",
+    "h2": "{ville} et <em>{rayon} km</em> autour.",
+    "lead": "Basé à {ville}, {nom} intervient dans toutes les communes voisines."
+  },
+  "pourquoi_h2": "Un artisan local, <em>du devis à la finition.</em>",
+  "pourquoi": [
+    [
+      "1",
+      "Seul interlocuteur",
+      "Vous parlez directement à l'artisan qui fait le chantier."
+    ],
+    [
+      "★",
+      "Clients satisfaits",
+      "Des clients qui recommandent notre travail."
+    ],
+    [
+      "{rayon} km",
+      "Artisan du coin",
+      "Basé à {ville}, on se déplace chez vous."
+    ],
+    [
+      "☎",
+      "Joignable",
+      "Un numéro direct : {tel}."
+    ]
+  ],
+  "faq": [
+    [
+      "Faites-vous des devis ?",
+      "Oui. Appelez le {tel} ou envoyez votre demande par SMS."
+    ],
+    [
+      "Dans quelles communes travaillez-vous ?",
+      "À {ville} et dans un rayon d'environ {rayon} km."
+    ],
+    [
+      "Faut-il vider la pièce ?",
+      "Non, on déplace et on protège les meubles."
+    ],
+    [
+      "Combien de temps pour une pièce ?",
+      "En général un à deux jours selon l'état des murs."
+    ]
+  ],
+  "contact": {
+    "h2": "Un projet ? <em style=\"color:var(--cyan)\">Parlons-en.</em>",
+    "lead": "Appelez directement ou envoyez votre demande par SMS en 30 secondes : on vous rappelle.",
+    "titre_form": "Demande de devis",
+    "besoins": [
+      "Intérieur",
+      "Façade",
+      "Papier peint",
+      "Boiseries",
+      "Autre"
+    ],
+    "delais": [
+      "Rapidement",
+      "Dans le mois",
+      "Pas pressé"
+    ],
+    "label_msg": "Décrivez votre projet",
+    "exemple": "Ex. : salon de 25 m² et couloir à repeindre en blanc…"
+  },
+  "pied": "Peintre à {ville} : peinture intérieure, façades, papier peint, boiseries.",
+  "horaires": "Du lundi au vendredi<br>Devis le samedi sur rendez-vous",
+  "mbar2": "Devis",
+  "palettes": [
+    [
+      "102a2e",
+      "0e8c8c",
+      "7fe0d4",
+      "ff5a5f",
+      "f2f8f7"
+    ],
+    [
+      "1b2440",
+      "2f6fe0",
+      "ffd166",
+      "ef476f",
+      "f5f7fb"
+    ],
+    [
+      "24201c",
+      "c2553a",
+      "f4c095",
+      "2a9d8f",
+      "faf6f1"
+    ]
+  ],
+  "police": {
+    "nom": "Syne",
+    "google": "Syne:wght@600..800",
+    "css": "h1,h2,h3,.logo-txt{font-stretch:normal}.hero h1{text-transform:none;letter-spacing:-.02em;font-size:clamp(2.3rem,5vw,4.4rem)}"
+  }
+}

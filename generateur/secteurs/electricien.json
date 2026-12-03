@@ -1,0 +1,282 @@
+{
+  "metier": "Électricien",
+  "schema": "Electrician",
+  "icone": "bolt",
+  "orbite": [
+    "panel",
+    "bulb",
+    "plug",
+    "ev"
+  ],
+  "rayon_km": 25,
+  "title": "{nom} — Électricien à {ville} · Dépannage, mise aux normes, rénovation",
+  "description": "{nom}, électricien à {ville} : dépannage, mise aux normes, tableau électrique, éclairage, borne de recharge. Appelez le {tel}.",
+  "topbar": "Électricien à {ville} et alentours · dépannage rapide",
+  "live": "Électricien à {ville} · appel direct",
+  "h1": [
+    [
+      "Plus de courant ?",
+      "On arrive.",
+      "Vite."
+    ],
+    [
+      "Une panne ?",
+      "Un appel",
+      "et la lumière revient."
+    ],
+    [
+      "Votre électricien",
+      "à {ville}.",
+      "Fiable."
+    ]
+  ],
+  "sous_titre": "Électricien à {ville} et dans les environs : dépannage, mise aux normes, tableau électrique, éclairage et rénovation.",
+  "cta2": "Demander un devis",
+  "preuve_lieu": "Basé à {ville}",
+  "preuve3": "⚡ Particuliers &amp; professionnels",
+  "preuve_sans_avis": "Artisan électricien de confiance",
+  "tag1": [
+    "Dépannage rapide",
+    "On décroche vite",
+    "clock"
+  ],
+  "tag2_sans_avis": [
+    "Artisan local",
+    "À {ville}"
+  ],
+  "nav": [
+    [
+      "services",
+      "Services"
+    ],
+    [
+      "normes",
+      "Mise aux normes"
+    ],
+    [
+      "zone",
+      "Zone"
+    ],
+    [
+      "avis",
+      "Avis"
+    ],
+    [
+      "contact",
+      "Devis"
+    ]
+  ],
+  "rapide": {
+    "titre": "Votre problème en un clic",
+    "eyebrow": "Appel direct",
+    "items": [
+      [
+        "bolt",
+        "Plus de courant"
+      ],
+      [
+        "panel",
+        "Disjoncteur qui saute"
+      ],
+      [
+        "plug",
+        "Prise en panne"
+      ],
+      [
+        "bulb",
+        "Éclairage"
+      ],
+      [
+        "radiator",
+        "Chauffage électrique"
+      ],
+      [
+        "intercom",
+        "Interphone"
+      ]
+    ]
+  },
+  "services": {
+    "eyebrow": "Nos services",
+    "h2": "Toute votre <em>électricité</em>, du dépannage à la rénovation.",
+    "lead": "Un seul interlocuteur pour la panne urgente comme pour les travaux, chez les particuliers comme chez les professionnels.",
+    "items": [
+      [
+        "bolt",
+        "Dépannage électrique",
+        "Coupure, court-circuit, disjoncteur qui saute : on trouve la panne et on la répare.",
+        true,
+        "Rapide"
+      ],
+      [
+        "shield",
+        "Mise aux normes",
+        "Mise en sécurité de votre installation, pour votre tranquillité et votre assurance."
+      ],
+      [
+        "panel",
+        "Tableau électrique",
+        "Remplacement ou création de tableau, ajout de circuits et de protections."
+      ],
+      [
+        "bulb",
+        "Éclairage",
+        "Spots, luminaires, éclairage extérieur et détecteurs de présence."
+      ],
+      [
+        "plug",
+        "Prises & circuits",
+        "Ajout de prises, de lignes dédiées et d'interrupteurs."
+      ],
+      [
+        "ev",
+        "Borne de recharge",
+        "Installation d'une borne pour votre voiture électrique."
+      ],
+      [
+        "radiator",
+        "Chauffage électrique",
+        "Pose et remplacement de radiateurs et sèche-serviettes."
+      ],
+      [
+        "intercom",
+        "Interphone & VMC",
+        "Interphone, visiophone et ventilation."
+      ]
+    ]
+  },
+  "atout": {
+    "id": "normes",
+    "eyebrow": "Mise aux normes",
+    "h2": "Une installation <em>sûre</em>, sans mauvaise surprise.",
+    "lead": "Disjoncteur qui saute, prises qui chauffent, vieux tableau à fusibles ? Une installation fatiguée peut être dangereuse. On fait le point et on la remet en sécurité.",
+    "points": [
+      [
+        "Diagnostic complet",
+        "On contrôle le tableau, les protections et la terre."
+      ],
+      [
+        "Panne localisée",
+        "On trouve le circuit en défaut sans tout démonter."
+      ],
+      [
+        "Travaux propres",
+        "Câblage soigné, saignées rebouchées, chantier nettoyé."
+      ]
+    ],
+    "cta": "J'ai une panne, j'appelle",
+    "ping": "PANNE ICI"
+  },
+  "etapes": {
+    "h2": "Un appel, et on s'occupe <em>de tout.</em>",
+    "items": [
+      [
+        "Vous appelez",
+        "Décrivez-nous la panne ou le projet."
+      ],
+      [
+        "On se déplace",
+        "Un électricien vient chez vous, à {ville} et alentour."
+      ],
+      [
+        "Devis clair",
+        "On vous explique les travaux et le prix avant de commencer."
+      ],
+      [
+        "C'est réglé",
+        "Installation testée et sécurisée."
+      ]
+    ]
+  },
+  "zone": {
+    "eyebrow": "Zone d'intervention",
+    "h2": "{ville} et <em>{rayon} km</em> autour.",
+    "lead": "Basé à {ville}, {nom} intervient dans toutes les communes voisines."
+  },
+  "pourquoi_h2": "Un artisan local, <em>joignable facilement.</em>",
+  "pourquoi": [
+    [
+      "1",
+      "Seul interlocuteur",
+      "Vous parlez directement à l'électricien qui intervient."
+    ],
+    [
+      "★",
+      "Clients satisfaits",
+      "Des clients qui recommandent notre travail."
+    ],
+    [
+      "{rayon} km",
+      "Artisan du coin",
+      "Basé à {ville}, on arrive vite chez vous."
+    ],
+    [
+      "☎",
+      "Joignable",
+      "Un numéro direct : {tel}."
+    ]
+  ],
+  "faq": [
+    [
+      "Intervenez-vous rapidement ?",
+      "Oui. Appelez le {tel} : on vous dit tout de suite quand on peut passer."
+    ],
+    [
+      "Dans quelles communes vous déplacez-vous ?",
+      "À {ville} et dans un rayon d'environ {rayon} km."
+    ],
+    [
+      "Mon disjoncteur saute, que faire ?",
+      "Débranchez les derniers appareils branchés, puis remontez le disjoncteur. S'il saute encore, laissez-le baissé et appelez-nous."
+    ],
+    [
+      "Faites-vous des devis ?",
+      "Oui, pour une mise aux normes, un tableau, une borne ou une rénovation. Remplissez le formulaire ou appelez-nous."
+    ]
+  ],
+  "contact": {
+    "h2": "Un problème ? <em style=\"color:var(--cyan)\">Parlons-en.</em>",
+    "lead": "Pour une panne, appelez directement : c'est le plus rapide. Pour un devis, envoyez-nous votre demande par SMS en 30 secondes.",
+    "titre_form": "Demande de devis",
+    "besoins": [
+      "Panne",
+      "Mise aux normes",
+      "Tableau",
+      "Éclairage",
+      "Autre"
+    ],
+    "label_msg": "Décrivez le problème",
+    "exemple": "Ex. : le disjoncteur saute dès que j'allume le four…"
+  },
+  "pied": "Électricien à {ville} : dépannage, mise aux normes, tableau électrique, éclairage, borne de recharge.",
+  "horaires": "Du lundi au samedi<br>Appelez pour une panne",
+  "mbar2": "Devis",
+  "palettes": [
+    [
+      "14161c",
+      "2b4fd8",
+      "ffd23f",
+      "ff7a00",
+      "f5f6f8"
+    ],
+    [
+      "1a1a1a",
+      "a87400",
+      "ffd23f",
+      "ff5a1f",
+      "f7f6f2"
+    ],
+    [
+      "0f1e2e",
+      "1f6feb",
+      "ffcc33",
+      "ff6b00",
+      "f3f6fa"
+    ]
+  ],
+  "police": {
+    "nom": "Sora",
+    "google": "Sora:wght@600..800",
+    "css": "h1,h2,h3,.logo-txt{font-stretch:normal}.hero h1{letter-spacing:-.04em;font-size:clamp(2.5rem,6vw,5.2rem)}"
+  }
+}

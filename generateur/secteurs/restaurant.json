@@ -1,0 +1,282 @@
+{
+  "metier": "Restaurant",
+  "schema": "Restaurant",
+  "icone": "plate",
+  "orbite": [
+    "glass",
+    "chef",
+    "leaf",
+    "coffee"
+  ],
+  "rayon_km": 8,
+  "title": "{nom} — Restaurant à {ville} · Cuisine maison, réservation",
+  "description": "{nom}, restaurant à {ville} : cuisine maison, réservation. Appelez le {tel}.",
+  "topbar": "Restaurant à {ville}",
+  "live": "Restaurant à {ville}",
+  "h1": [
+    [
+      "Une bonne table",
+      "à {ville}.",
+      "Bienvenue."
+    ],
+    [
+      "Venez",
+      "comme vous êtes.",
+      "Repartez ravis."
+    ],
+    [
+      "Le goût",
+      "du fait",
+      "maison."
+    ]
+  ],
+  "sous_titre": "Restaurant à {ville} : cuisine généreuse, produits frais et accueil chaleureux. Réservez en un appel.",
+  "cta2": "Réserver une table",
+  "preuve_lieu": "À {ville}",
+  "preuve3": "🍽️ Sur place &amp; à emporter",
+  "preuve_sans_avis": "Adresse de quartier à {ville}",
+  "tag1": [
+    "Réservation",
+    "Par téléphone",
+    "calendar"
+  ],
+  "tag2_sans_avis": [
+    "Commerce local",
+    "À {ville}"
+  ],
+  "nav": [
+    [
+      "carte",
+      "La carte"
+    ],
+    [
+      "maison",
+      "Fait maison"
+    ],
+    [
+      "zone",
+      "Accès"
+    ],
+    [
+      "avis",
+      "Avis"
+    ],
+    [
+      "contact",
+      "Réserver"
+    ]
+  ],
+  "rapide": {
+    "titre": "En un clic",
+    "eyebrow": "Appel direct",
+    "items": [
+      [
+        "calendar",
+        "Réserver une table"
+      ],
+      [
+        "bag",
+        "Commander à emporter"
+      ],
+      [
+        "group",
+        "Groupe & événement"
+      ],
+      [
+        "pin",
+        "Itinéraire",
+        "maps"
+      ],
+      [
+        "clock",
+        "Horaires",
+        "contact"
+      ],
+      [
+        "chat",
+        "Nous écrire",
+        "contact"
+      ]
+    ]
+  },
+  "services": {
+    "eyebrow": "La carte",
+    "h2": "Une cuisine <em>généreuse</em>, préparée sur place.",
+    "lead": "Des plats du jour, des classiques de la maison et des desserts faits ici. Demandez-nous le plat du jour.",
+    "items": [
+      [
+        "chef",
+        "Plat du jour",
+        "Un plat différent chaque jour, selon le marché.",
+        true,
+        "Midi"
+      ],
+      [
+        "plate",
+        "Entrées & plats",
+        "Les classiques de la maison, préparés à la commande."
+      ],
+      [
+        "cake",
+        "Desserts maison",
+        "Des desserts faits sur place."
+      ],
+      [
+        "glass",
+        "Boissons",
+        "Vins, softs, cafés et apéritifs."
+      ],
+      [
+        "bag",
+        "À emporter",
+        "Commandez par téléphone, passez récupérer."
+      ],
+      [
+        "group",
+        "Groupes",
+        "Anniversaires, repas d'équipe, événements."
+      ]
+    ]
+  },
+  "atout": {
+    "id": "maison",
+    "eyebrow": "Fait maison",
+    "h2": "Ici, on cuisine <em>pour de vrai.</em>",
+    "lead": "Des produits frais, des recettes de la maison et le temps de bien faire. C'est pour ça que les clients reviennent.",
+    "points": [
+      [
+        "Produits frais",
+        "Choisis pour leur goût."
+      ],
+      [
+        "Préparé sur place",
+        "Tout est cuisiné dans notre cuisine."
+      ],
+      [
+        "Accueil chaleureux",
+        "On vous reçoit comme à la maison."
+      ]
+    ],
+    "cta": "Réserver une table",
+    "ping": "TABLE LIBRE"
+  },
+  "etapes": {
+    "h2": "Réserver, <em>c'est simple.</em>",
+    "items": [
+      [
+        "Vous appelez",
+        "Ou envoyez-nous un SMS."
+      ],
+      [
+        "On note",
+        "Jour, heure et nombre de personnes."
+      ],
+      [
+        "On vous attend",
+        "Votre table est prête."
+      ],
+      [
+        "Bon appétit",
+        "Il ne reste plus qu'à savourer."
+      ]
+    ]
+  },
+  "zone": {
+    "eyebrow": "Nous trouver",
+    "h2": "À <em>{ville}</em>, tout près de chez vous.",
+    "lead": "Au cœur de {ville}, facile d'accès. Cliquez sur « Itinéraire » pour venir jusqu'à nous."
+  },
+  "pourquoi_h2": "Une adresse où l'on <em>revient.</em>",
+  "pourquoi": [
+    [
+      "★",
+      "Clients ravis",
+      "Des habitués qui reviennent."
+    ],
+    [
+      "1",
+      "Appel suffit",
+      "Pour réserver votre table."
+    ],
+    [
+      "🍷",
+      "Pour toutes les occasions",
+      "Déjeuner, dîner, groupes."
+    ],
+    [
+      "📍",
+      "Commerce de quartier",
+      "À {ville}, facile à trouver."
+    ]
+  ],
+  "faq": [
+    [
+      "Faut-il réserver ?",
+      "C'est conseillé, surtout le week-end. Appelez le {tel}."
+    ],
+    [
+      "Proposez-vous la vente à emporter ?",
+      "Oui, commandez par téléphone et passez récupérer votre repas."
+    ],
+    [
+      "Accueillez-vous les groupes ?",
+      "Oui, appelez-nous pour organiser votre repas."
+    ],
+    [
+      "Où êtes-vous situés ?",
+      "À {ville}. Le lien « Itinéraire » vous guide jusqu'à nous."
+    ]
+  ],
+  "contact": {
+    "cta2": "Réserver une table",
+    "h2": "Une table ? <em style=\"color:var(--cyan)\">On vous la garde.</em>",
+    "lead": "Appelez pour réserver, c'est le plus simple. Vous pouvez aussi nous envoyer votre demande par SMS.",
+    "titre_form": "Réserver une table",
+    "besoins": [
+      "2 personnes",
+      "3-4 personnes",
+      "5-8 personnes",
+      "Groupe"
+    ],
+    "delais": [
+      "Ce midi",
+      "Ce soir",
+      "Un autre jour"
+    ],
+    "label_delai": "Quand ?",
+    "label_msg": "Précisions",
+    "exemple": "Ex. : samedi soir 20 h, une chaise bébé…"
+  },
+  "pied": "Restaurant à {ville} : cuisine maison, plat du jour, vente à emporter, groupes.",
+  "horaires": "Horaires à confirmer<br>Appelez-nous",
+  "mbar2": "Réserver",
+  "palettes": [
+    [
+      "2b0f1c",
+      "b3214f",
+      "f2b84b",
+      "ff6a3d",
+      "faf5f2"
+    ],
+    [
+      "1c1a17",
+      "8c6a3a",
+      "e3c27a",
+      "c8553d",
+      "f8f5ef"
+    ],
+    [
+      "102320",
+      "2e7d5b",
+      "e9c46a",
+      "e76f51",
+      "f5f7f2"
+    ]
+  ],
+  "police": {
+    "nom": "Fraunces",
+    "google": "Fraunces:opsz,wght@9..144,600..900",
+    "secours": "Georgia,serif",
+    "css": "h1,h2,h3,.logo-txt{font-stretch:normal}.hero h1{text-transform:none;letter-spacing:-.02em;font-size:clamp(2.6rem,6vw,5.4rem)}"
+  }
+}
