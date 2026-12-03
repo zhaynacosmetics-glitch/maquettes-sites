@@ -497,6 +497,13 @@ def main():
         faits.append(p)
 
     vide = '<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page introuvable</title></head><body style="font-family:system-ui;padding:40px;color:#333">Page introuvable.</body></html>'
+    # pages faites à la main (ex. gsh-plomberie/) à garder sur le même site :
+    # tout ce qui est dans un dossier « pages-fixes » à côté du fichier de prospects
+    fixes = src.parent / "pages-fixes"
+    if fixes.is_dir():
+        for f in fixes.iterdir():
+            (shutil.copytree if f.is_dir() else shutil.copy)(f, sortie / f.name)
+            print("  + page fixe :", f.name)
     (sortie / "index.html").write_text(vide, encoding="utf-8")
     (sortie / "404.html").write_text(vide, encoding="utf-8")
     (sortie / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")

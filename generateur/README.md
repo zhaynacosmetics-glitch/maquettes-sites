@@ -20,6 +20,10 @@ Un seul fichier de prospects cumulé pour toutes les vagues : chaque publication
 Le générateur ajoute lui-même `chemin` (adresse de la page) et `variante` (1, 2 ou 3),
 puis les réécrit dans le fichier : une page garde la même adresse d'une génération à l'autre.
 
+## Pages faites à la main
+
+Chaque publication remplace tout le site. Pour garder une page faite à la main (ex. `gsh-plomberie/index.html`), la mettre dans un dossier `pages-fixes/` à côté du fichier de prospects : elle est recopiée telle quelle dans `dist/`.
+
 ## Secteurs
 
 Un fichier par secteur dans `secteurs/` (plombier, electricien, macon, peintre, restaurant,
