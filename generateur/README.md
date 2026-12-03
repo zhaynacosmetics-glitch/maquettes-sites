@@ -1,7 +1,7 @@
 # Générateur de maquettes
 
 Un fichier de prospects (JSON ou CSV) donne un site statique : une page par prospect,
-à une adresse non devinable, en noindex, prête pour Netlify Drop ou Cloudflare Pages.
+à une adresse courte et non devinable (ex. `/ves-k3m9tq2/`), en noindex, prête pour Netlify Drop ou Cloudflare Pages.
 
 ## Lancer
 
@@ -14,6 +14,8 @@ Aucune dépendance : Python 3 suffit.
 
 Colonnes : `nom`, `secteur`, `telephone`, `ville`, `code_postal`, `note`, `avis`.
 Facultatif : `sous_titre`, `horaires`, `rayon_km`, `ne_pas_contacter` (oui → pas de page).
+
+Un seul fichier de prospects cumulé pour toutes les vagues : chaque publication remplace tout le site, donc on régénère toutes les pages d'un coup (1000 pages en environ 20 s) et on publie par lots d'au moins 50 nouvelles maquettes.
 
 Le générateur ajoute lui-même `chemin` (adresse de la page) et `variante` (1, 2 ou 3),
 puis les réécrit dans le fichier : une page garde la même adresse d'une génération à l'autre.

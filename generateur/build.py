@@ -488,7 +488,8 @@ def main():
             erreurs.append(f'{p.get("nom")} : secteur inconnu « {p.get("secteur")} »')
             continue
         if not p.get("chemin"):
-            p["chemin"] = f'{slug(p["nom"])}-{secrets.token_hex(5)}'
+            court = slug(p["nom"]).split("-")[0][:10] or "m"
+            p["chemin"] = f'{court}-{"".join(secrets.choice("abcdefghijkmnpqrstuvwxyz23456789") for _ in range(7))}'
         d = sortie / p["chemin"]
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(rendre(p, sec, int(p["variante"]) - 1), encoding="utf-8")
