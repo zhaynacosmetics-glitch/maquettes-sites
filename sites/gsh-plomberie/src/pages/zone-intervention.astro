@@ -1,0 +1,53 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import ZoneMap from '../components/ZoneMap.astro';
+import e from '../data/entreprise.json';
+
+const villes = e.communes.map((c) => c.nom).sort((a, b) => a.localeCompare(b, 'fr'));
+---
+<Base
+  title={`Zone d'intervention · ${e.nom}, plombier autour d'Annemasse`}
+  description={`${e.nom} intervient dans un rayon de ${e.rayonKm} km autour de ${e.siege.commune} : Annemasse, Gaillard, Thonon-les-Bains, Annecy, Saint-Julien-en-Genevois, pays de Gex…`}
+  page="zone"
+>
+  <section class="zone-page dark">
+    <div class="wrap zp-grid">
+      <div class="zp-copy">
+        <p class="label">Zone d'intervention</p>
+        <h1>{e.rayonKm}&nbsp;km autour de {e.siege.commune}.</h1>
+        <p class="lead">Basé à {e.siege.commune}, à côté d'Annemasse, {e.nom} se déplace dans tout le Genevois haut-savoyard, le Chablais, la vallée de l'Arve, le bassin annécien et le pays de Gex.</p>
+        <a class="btn btn-copper" href={`tel:${e.telephone.lien}`}><Icon name="phone" /><span class="tel-num">{e.telephone.affiche}</span></a>
+      </div>
+      <div class="zp-map"><ZoneMap /></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="label">Communes desservies</p>
+        <h2>Votre commune n'est pas dans la liste&nbsp;?</h2>
+        <p class="lead">Le secteur couvre un rayon de {e.rayonKm}&nbsp;km. Un appel suffit pour vérifier.</p>
+      </div>
+      <ul class="towns reveal">
+        {villes.map((v) => <li class={v === e.siege.commune ? 'is-home' : ''}><Icon name="pin" />{v}{v === e.siege.commune && <small>siège</small>}</li>)}
+      </ul>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .zone-page { padding: clamp(48px, 7vw, 96px) 0; }
+  .zp-grid { display: grid; gap: 40px; align-items: center; }
+  @media (min-width: 980px) { .zp-grid { grid-template-columns: 0.9fr 1.1fr; gap: 64px; } }
+  .zone-page h1 { margin-top: 20px; font-size: clamp(2.6rem, 6.4vw, 5rem); }
+  .zone-page .lead { margin: 22px 0 32px; }
+  .towns { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; border-top: 2px solid var(--ink); }
+  @media (min-width: 560px) { .towns { grid-template-columns: 1fr 1fr; column-gap: 32px; } }
+  @media (min-width: 960px) { .towns { grid-template-columns: repeat(4, 1fr); } }
+  .towns li { display: flex; align-items: center; gap: 10px; padding: 15px 0; border-bottom: 1px solid var(--line); font-weight: 550; }
+  .towns :global(svg) { width: 18px; height: 18px; color: var(--copper); flex: none; }
+  .towns .is-home { color: var(--copper); }
+  .towns small { margin-left: auto; font-family: var(--f-mono); font-size: 0.7rem; text-transform: uppercase; letter-spacing: .06em; }
+</style>

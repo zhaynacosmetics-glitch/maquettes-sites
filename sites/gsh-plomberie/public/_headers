@@ -1,0 +1,5 @@
+# Lu par Netlify et Cloudflare Pages. Empêche l'indexation de toute la maquette.
+/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Referrer-Policy: no-referrer
+  X-Content-Type-Options: nosniff

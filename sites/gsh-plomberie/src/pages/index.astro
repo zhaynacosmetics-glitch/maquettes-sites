@@ -1,0 +1,323 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import PipePlan from '../components/PipePlan.astro';
+import ZoneMap from '../components/ZoneMap.astro';
+import e from '../data/entreprise.json';
+
+const icons = { urgence: 'drop', 'salle-de-bains': 'bath', chauffage: 'flame' } as const;
+const villes = e.communes.filter((c) => !c.siege).map((c) => c.nom);
+---
+<Base
+  title={`${e.nom} · Plombier à ${e.siege.commune} et Annemasse, 24 h/24`}
+  description={`${e.nom}, plombier basé à ${e.siege.commune} : dépannage 24 h/24 et 7 j/7, recherche de fuites, salles de bains et chauffe-eau, dans un rayon de ${e.rayonKm} km.`}
+  page="accueil"
+>
+  <!-- PREMIER ÉCRAN -->
+  <section class="hero dark">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="label">Plombier · {e.siege.commune}<span class="hide-xs"> · Annemasse</span></p>
+        <h1>Une fuite&nbsp;? Une panne&nbsp;? <em>Jour et nuit.</em></h1>
+        <p class="lead">Dépannage 24&nbsp;h/24, salles de bains et chauffe-eau&nbsp;: {e.nom} intervient chez les particuliers et les professionnels, à {e.rayonKm}&nbsp;km autour de {e.siege.commune}.</p>
+
+        <div class="hero-clock" aria-live="off">
+          <span class="hc-dot" aria-hidden="true"></span>
+          <span><span class="hc-time" data-clock>Ouvert</span> · ouvert 24 h/24</span>
+        </div>
+
+        <div class="hero-ctas">
+          <a class="btn btn-copper btn-xl" href={`tel:${e.telephone.lien}`}><Icon name="phone" /><span class="tel-num">{e.telephone.affiche}</span></a>
+          <a class="btn btn-ghost" href="/contact/#devis">Demander un devis <Icon name="arrow" /></a>
+        </div>
+
+        <a class="hero-rating" href="https://www.google.com/maps/search/GSH+Plomberie+V%C3%A9traz-Monthoux" rel="noopener noreferrer" target="_blank">
+          <span class="stars" aria-hidden="true">{[1,2,3,4,5].map(() => <Icon name="star" />)}</span>
+          <span><strong>{e.noteGoogle.note}</strong> sur Google · {e.noteGoogle.avis} avis</span>
+        </a>
+      </div>
+      <div class="hero-art">
+        <PipePlan />
+      </div>
+    </div>
+  </section>
+
+  <!-- REPÈRES -->
+  <section class="facts" aria-label="En bref">
+    <div class="wrap facts-grid">
+      <div class="fact"><Icon name="clock" /><div><strong>24 h/24, 7 j/7</strong><span>Du lundi au dimanche</span></div></div>
+      <div class="fact"><Icon name="pin" /><div><strong>{e.rayonKm} km autour de {e.siege.commune}</strong><span>Annemasse, Genevois, Chablais, pays de Gex</span></div></div>
+      <div class="fact"><Icon name="check" /><div><strong>{e.clientele}</strong><span>Paiement : {e.paiements.join(', ').toLowerCase()}</span></div></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="label">Ce que fait {e.nom}</p>
+        <h2>De l'urgence à la rénovation.</h2>
+        <p class="lead">Dépannage, rénovation et entretien&nbsp;: un seul numéro pour toute la plomberie de la maison ou du local.</p>
+      </div>
+
+      <ol class="svc-list">
+        {e.services.map((s, i) => (
+          <li class="svc reveal">
+            <div class="svc-head">
+              <span class="svc-num">0{i + 1}</span>
+              <span class="svc-ico"><Icon name={icons[s.id as keyof typeof icons]} /></span>
+            </div>
+            <h3>{s.titre}</h3>
+            <p class="svc-resume">{s.resume}</p>
+            <ul>
+              {s.prestations.slice(0, 4).map((p) => <li>{p}</li>)}
+            </ul>
+            <a class="svc-link" href={`/services/#${s.id}`}>Tout voir <Icon name="arrow" /></a>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <!-- EN CAS DE FUITE -->
+  <section class="section urgent dark">
+    <div class="wrap urgent-grid">
+      <div class="reveal">
+        <p class="label">En cas de fuite</p>
+        <h2>Les bons réflexes en attendant le plombier.</h2>
+        <p class="lead">Quelques gestes simples limitent les dégâts. Ensuite, un appel suffit.</p>
+        <a class="btn btn-copper" href={`tel:${e.telephone.lien}`}><Icon name="phone" />Appeler le <span class="tel-num">{e.telephone.affiche}</span></a>
+      </div>
+      <ol class="steps reveal">
+        <li><span class="step-n">1</span><div><strong>Coupez l'eau</strong><p>Fermez le robinet d'arrêt général, souvent près du compteur, sous l'évier ou dans la cave.</p></div></li>
+        <li><span class="step-n">2</span><div><strong>Éloignez l'eau de l'électricité</strong><p>Si l'eau approche des prises ou d'un appareil, coupez le disjoncteur concerné.</p></div></li>
+        <li><span class="step-n">3</span><div><strong>Épongez et protégez</strong><p>Serpillières, seaux, objets surélevés&nbsp;: protégez ce qui peut l'être.</p></div></li>
+        <li><span class="step-n">4</span><div><strong>Prenez quelques photos</strong><p>Utiles pour le diagnostic et pour votre assurance habitation.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- AVIS -->
+  <section class="section paper-2">
+    <div class="wrap reviews">
+      <div class="review-score reveal">
+        <p class="label">Avis clients</p>
+        <p class="score"><span>{e.noteGoogle.note}</span><small>/5</small></p>
+        <p class="stars stars-dark" aria-hidden="true">{[1,2,3,4,5].map(() => <Icon name="star" />)}</p>
+        <p class="score-meta">Note moyenne sur Google, {e.noteGoogle.avis} avis <span>(relevé {e.noteGoogle.releve})</span></p>
+      </div>
+      <div class="review-quotes">
+        {e.avis.map((r) => (
+          <figure class="quote reveal">
+            <blockquote><p>«&nbsp;{r.texte}&nbsp;»</p></blockquote>
+            <figcaption><strong>{r.sujet}</strong><span>{r.source}</span></figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTOS (emplacements réservés) -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="label">Réalisations</p>
+        <h2>Vos chantiers, en images.</h2>
+        <p class="lead">Dans la version finale, cette galerie montrera vos propres photos&nbsp;: salles de bains terminées, installations, interventions.</p>
+      </div>
+      <div class="gallery">
+        {[['Salle de bains', 'bath'], ['Douche à l’italienne', 'drop'], ['Chauffe-eau', 'flame'], ['Intervention', 'valve']].map(([t, ic], i) => (
+          <div class="slot reveal">
+            <span class="slot-ico"><Icon name={ic as any} /></span>
+            <span class="slot-tag">Photo {i + 1} · {t}</span>
+          </div>
+        ))}
+      </div>
+      <p class="slot-note">Emplacements réservés&nbsp;: aucune photo n'a été ajoutée sans l'accord de l'entreprise.</p>
+    </div>
+  </section>
+
+  <!-- ZONE -->
+  <section class="section dark zone-teaser">
+    <div class="wrap zone-grid">
+      <div class="reveal">
+        <p class="label">Zone d'intervention</p>
+        <h2>Depuis {e.siege.commune}, jusqu'à {e.rayonKm}&nbsp;km.</h2>
+        <p class="lead">Annemasse et son agglomération, le Genevois, le Chablais, la vallée de l'Arve, Annecy et le pays de Gex.</p>
+        <ul class="city-chips">
+          {villes.slice(0, 10).map((v) => <li>{v}</li>)}
+          <li class="more"><a href="/zone-intervention/">+ {villes.length - 10} communes</a></li>
+        </ul>
+      </div>
+      <div class="reveal"><ZoneMap compact /></div>
+    </div>
+  </section>
+
+  <!-- APPEL FINAL -->
+  <section class="final">
+    <div class="wrap final-inner">
+      <p class="label">Un problème de plomberie&nbsp;?</p>
+      <a class="final-tel tel-num" href={`tel:${e.telephone.lien}`}>{e.telephone.affiche}</a>
+      <p class="final-sub">{e.horaires} · {e.nom}</p>
+    </div>
+  </section>
+
+  <script is:inline>
+    // Heure locale de Haute-Savoie, mise à jour chaque minute.
+    (function () {
+      var el = document.querySelector('[data-clock]');
+      if (!el) return;
+      function tick() {
+        var t = new Intl.DateTimeFormat('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date());
+        el.textContent = 'Il est ' + t.replace(':', ' h ');
+      }
+      tick(); setInterval(tick, 30000);
+    })();
+  </script>
+</Base>
+
+<style>
+  /* Premier écran */
+  .hero { position: relative; overflow: hidden; padding: clamp(40px, 6vw, 88px) 0 clamp(56px, 7vw, 96px); }
+  .hero::after {
+    content: ''; position: absolute; inset: auto 0 0 0; height: 6px;
+    background: repeating-linear-gradient(90deg, var(--copper-bright) 0 40px, transparent 40px 48px);
+    opacity: .9;
+  }
+  .hero-grid { display: grid; gap: 40px; align-items: center; }
+  @media (min-width: 980px) { .hero-grid { grid-template-columns: 1.15fr 0.85fr; gap: 56px; } }
+  .hero h1 { margin-top: 22px; max-width: 12ch; }
+  @media (max-width: 400px) { .hide-xs { display: none; } }
+  @media (max-width: 560px) {
+    .hero { padding-top: 22px; }
+    .hero h1 { margin-top: 12px; font-size: 2.5rem; }
+    .hero .lead { margin-top: 14px; font-size: 1rem; }
+    .hero-clock { margin-top: 18px; }
+    .hero-ctas { margin-top: 18px; }
+  }
+  .hero h1 em { font-style: normal; color: var(--copper-bright); font-stretch: 100%; display: inline-block; }
+  .hero .lead { margin-top: 24px; }
+  .hero-clock {
+    margin-top: 28px; display: inline-flex; align-items: center; gap: 10px;
+    font-family: var(--f-mono); font-size: 0.85rem; color: var(--text-inv);
+    padding: 8px 14px; border: 1px solid var(--line-inv); border-radius: 999px; background: rgba(255,255,255,.03);
+  }
+  .hc-dot { width: 9px; height: 9px; border-radius: 50%; background: #5fd38a; box-shadow: 0 0 0 4px rgba(95,211,138,.18); }
+  @media (prefers-reduced-motion: no-preference) { .hc-dot { animation: pulse 2s ease-in-out infinite; } }
+  @keyframes pulse { 50% { box-shadow: 0 0 0 8px rgba(95,211,138,0); } }
+  .hero-ctas { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn-xl { min-height: 60px; font-size: 1.25rem; padding: 0 26px; }
+  .hero-rating {
+    margin-top: 28px; display: inline-flex; align-items: center; gap: 12px; text-decoration: none;
+    color: var(--text-inv-soft); font-size: 0.95rem;
+  }
+  .hero-rating strong { color: var(--text-inv); }
+  .hero-rating:hover span:last-child { text-decoration: underline; }
+  .stars { display: inline-flex; gap: 2px; color: #f3b13c; margin: 0; }
+  .stars :global(svg) { width: 18px; height: 18px; }
+  .hero-art { position: relative; max-width: 520px; width: 100%; margin-inline: auto; }
+  @media (max-width: 979px) { .hero-art { max-width: 420px; margin-top: -8px; } }
+  @media (max-width: 560px) { .hero-art { max-width: 320px; margin-top: 8px; } }
+
+  /* Repères */
+  .facts { border-bottom: 1px solid var(--line); background: var(--paper); }
+  .facts-grid { display: grid; grid-template-columns: 1fr; }
+  @media (min-width: 820px) { .facts-grid { grid-template-columns: repeat(3, 1fr); } }
+  .fact { display: flex; gap: 14px; align-items: flex-start; padding: 26px 0; }
+  .fact + .fact { border-top: 1px solid var(--line); }
+  @media (min-width: 820px) { .fact + .fact { border-top: 0; border-left: 1px solid var(--line); padding-left: 28px; } }
+  .fact :global(svg) { width: 26px; height: 26px; color: var(--copper); flex: none; margin-top: 2px; }
+  .fact strong { display: block; font-family: var(--f-display); font-size: 1.12rem; font-weight: 720; }
+  .fact span { color: var(--text-soft); font-size: 0.95rem; }
+
+  /* Services */
+  .svc-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; border-top: 2px solid var(--ink); }
+  @media (min-width: 900px) { .svc-list { grid-template-columns: repeat(3, 1fr); } }
+  .svc { padding: 32px 0 36px; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; }
+  @media (min-width: 900px) {
+    .svc { padding: 32px 32px 40px; border-bottom: 0; }
+    .svc + .svc { border-left: 1px solid var(--line); }
+    .svc:first-child { padding-left: 0; }
+  }
+  .svc-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
+  .svc-num { font-family: var(--f-mono); color: var(--copper); font-size: 0.85rem; }
+  .svc-ico { width: 52px; height: 52px; display: grid; place-items: center; background: var(--ink); color: var(--copper-bright); border-radius: 50%; }
+  .svc-ico :global(svg) { width: 26px; height: 26px; }
+  .svc h3 { font-size: 1.6rem; font-stretch: 92%; }
+  .svc-resume { margin-top: 10px; color: var(--text-soft); }
+  .svc ul { list-style: none; margin: 20px 0 24px; padding: 0; display: grid; gap: 8px; }
+  .svc ul li { padding-left: 20px; position: relative; font-size: 0.98rem; }
+  .svc ul li::before { content: ''; position: absolute; left: 0; top: 0.72em; width: 10px; height: 2px; background: var(--copper); }
+  .svc-link { margin-top: auto; display: inline-flex; align-items: center; gap: 8px; font-weight: 650; color: var(--copper); text-decoration: none; }
+  .svc-link :global(svg) { width: 18px; height: 18px; transition: transform .2s; }
+  .svc-link:hover :global(svg) { transform: translateX(4px); }
+
+  /* Fuite */
+  .urgent-grid { display: grid; gap: 48px; }
+  @media (min-width: 960px) { .urgent-grid { grid-template-columns: 1fr 1.1fr; align-items: start; gap: 80px; } }
+  .urgent h2 { margin-top: 18px; }
+  .urgent .lead { margin: 20px 0 30px; }
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; counter-reset: s; }
+  .steps li { display: grid; grid-template-columns: 56px 1fr; gap: 18px; padding: 24px 0; border-top: 1px solid var(--line-inv); }
+  .steps li:last-child { border-bottom: 1px solid var(--line-inv); }
+  .step-n {
+    width: 48px; height: 48px; display: grid; place-items: center; border: 1.5px solid var(--copper-bright); color: var(--copper-bright);
+    font-family: var(--f-display); font-weight: 800; font-size: 1.3rem; border-radius: 50%;
+  }
+  .steps strong { font-family: var(--f-display); font-size: 1.25rem; font-weight: 720; }
+  .steps p { color: var(--text-inv-soft); margin-top: 4px; }
+
+  /* Avis */
+  .reviews { display: grid; gap: 40px; }
+  @media (min-width: 900px) { .reviews { grid-template-columns: 0.8fr 1.2fr; gap: 72px; align-items: center; } }
+  .score { margin-top: 18px; font-family: var(--f-display); font-weight: 800; font-stretch: 110%; line-height: .9; }
+  .score span { font-size: clamp(5rem, 12vw, 8.5rem); letter-spacing: -0.04em; }
+  .score small { font-size: 2rem; color: var(--text-soft); margin-left: 6px; }
+  .stars-dark { margin-top: 12px; color: #d9921f; }
+  .stars-dark :global(svg) { width: 24px; height: 24px; }
+  .score-meta { margin-top: 12px; color: var(--text-soft); }
+  .score-meta span { white-space: nowrap; }
+  .review-quotes { display: grid; gap: 18px; }
+  .quote { margin: 0; background: var(--paper); border-left: 4px solid var(--copper); padding: 28px 30px; border-radius: 0 var(--radius) var(--radius) 0; }
+  .quote blockquote { margin: 0; font-family: var(--f-display); font-size: clamp(1.25rem, 2.2vw, 1.6rem); font-weight: 600; line-height: 1.3; font-stretch: 95%; }
+  .quote figcaption { margin-top: 16px; display: grid; gap: 4px; font-size: 0.9rem; }
+  .quote figcaption span { color: var(--text-soft); font-family: var(--f-mono); font-size: 0.78rem; letter-spacing: .02em; }
+
+  /* Galerie réservée */
+  .gallery { display: grid; gap: 12px; grid-template-columns: repeat(2, 1fr); }
+  @media (min-width: 900px) { .gallery { grid-template-columns: repeat(4, 1fr); } }
+  .slot {
+    position: relative; aspect-ratio: 4 / 3; max-height: 200px; border: 1.5px dashed rgba(16,23,30,.3); border-radius: var(--radius);
+    background: repeating-linear-gradient(135deg, var(--paper-2) 0 14px, #e6ded0 14px 15px);
+    display: flex; align-items: flex-end; overflow: hidden;
+  }
+  .slot-ico { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -62%); width: 54px; height: 54px; display: grid; place-items: center; border-radius: 50%; background: var(--paper); color: var(--copper); border: 1px solid var(--line); }
+  .slot-ico :global(svg) { width: 26px; height: 26px; }
+  .slot-tag {
+    position: relative; margin: 10px; max-width: calc(100% - 20px); padding: 6px 10px; background: var(--paper); border: 1px solid var(--line);
+    font-family: var(--f-mono); font-size: 0.72rem; letter-spacing: .03em; color: var(--text-soft);
+  }
+  .slot-note { margin-top: 16px; font-size: 0.88rem; color: var(--text-soft); }
+
+  /* Zone */
+  .zone-grid { display: grid; gap: 48px; align-items: center; }
+  @media (min-width: 960px) { .zone-grid { grid-template-columns: 1fr 1fr; gap: 72px; } }
+  .zone-teaser h2 { margin-top: 18px; }
+  .zone-teaser .lead { margin-top: 20px; }
+  .city-chips { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .city-chips li { padding: 7px 12px; border: 1px solid var(--line-inv); border-radius: 999px; font-size: 0.9rem; }
+  .city-chips .more { border-color: var(--copper-bright); }
+  .city-chips .more a { color: var(--copper-bright); text-decoration: none; font-weight: 600; }
+
+  /* Appel final */
+  .final { background: var(--copper); color: #fff; padding: clamp(64px, 9vw, 112px) 0; text-align: center; }
+  .final-inner { display: flex; flex-direction: column; align-items: center; }
+  .final .label { color: #fff; justify-content: center; }
+  .final .label::before { display: none; }
+  .final-tel {
+    display: inline-block; margin-top: 16px; font-family: var(--f-display); font-weight: 800; font-stretch: 110%;
+    font-size: clamp(2.6rem, 9vw, 6.5rem); line-height: 1; letter-spacing: -0.03em; color: #fff; text-decoration: none;
+  }
+  .final-tel:hover { text-decoration: underline; text-decoration-thickness: 4px; text-underline-offset: 8px; }
+  .final-sub { margin-top: 16px; font-family: var(--f-mono); font-size: 0.85rem; opacity: .9; }
+</style>

@@ -1,0 +1,92 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import e from '../data/entreprise.json';
+import a from '../data/apercu.json';
+---
+<Base
+  title={`À propos de cet aperçu · ${e.nom}`}
+  description={`Ce site est une maquette préparée pour ${e.nom}. Ce qu'elle contient, ce que comprend l'offre et les prochaines étapes.`}
+  page="apercu"
+>
+  <section class="ap-hero">
+    <div class="wrap ap-narrow">
+      <p class="label">À propos de cet aperçu</p>
+      <h1>Ce site a été préparé pour {e.nom}.</h1>
+      <p class="lead">C'est une maquette&nbsp;: elle n'est pas publiée, n'apparaît pas sur Google et n'est visible qu'avec le lien. Rien n'a été commandé.</p>
+      <p class="ap-who">Préparée par <strong>{a.proposant}</strong>. {a.contact}</p>
+    </div>
+  </section>
+
+  <section class="section ap-body">
+    <div class="wrap ap-narrow">
+      <div class="ap-block reveal">
+        <h2>D'où viennent les informations</h2>
+        <p>Uniquement de sources publiques&nbsp;: registre des entreprises, fiche Pages Jaunes, fiche Obat et note Google. Les photos de chantier ne sont pas ajoutées sans votre accord&nbsp;: les emplacements sont prêts à les recevoir. Tout peut être corrigé.</p>
+      </div>
+
+      <div class="ap-offer reveal">
+        <div class="ap-price">
+          <p class="label">L'offre</p>
+          <p class="price">{a.prix}</p>
+          <p class="price-sub">pour la création du site</p>
+        </div>
+        <div>
+          <h3>Compris</h3>
+          <ul class="ap-list">
+            {a.inclus.map((i) => <li><Icon name="check" />{i}</li>)}
+          </ul>
+          <h3 class="ap-h3-2">À part</h3>
+          <ul class="ap-list ap-list-muted">
+            {a.aPart.map((i) => <li><span class="dash" aria-hidden="true"></span>{i}</li>)}
+          </ul>
+        </div>
+      </div>
+
+      <div class="ap-block reveal">
+        <h2>Comment ça se passe</h2>
+        <ol class="ap-steps">
+          {a.etapes.map((s, i) => <li><span>{i + 1}</span>{s}</li>)}
+        </ol>
+        <p class="ap-note">Aucun paiement n'est demandé avant que vous ayez validé ce qui est compris.</p>
+      </div>
+
+      <div class="ap-cta reveal">
+        <p>{a.contact}</p>
+        <a class="btn btn-ghost" href="/">Revenir au site <Icon name="arrow" /></a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .ap-narrow { max-width: 860px; }
+  .ap-hero { padding: clamp(56px, 8vw, 104px) 0 clamp(40px, 5vw, 56px); border-bottom: 2px solid var(--ink); }
+  .ap-hero h1 { margin-top: 20px; font-size: clamp(2.2rem, 5.4vw, 4rem); max-width: 18ch; }
+  .ap-hero .lead { margin-top: 22px; max-width: 52ch; }
+  .ap-who { margin-top: 24px; padding: 16px 18px; background: var(--paper-2); border-left: 4px solid var(--copper); }
+  .ap-body { padding-top: clamp(48px, 6vw, 72px); }
+  .ap-block + .ap-offer, .ap-offer + .ap-block, .ap-block + .ap-cta { margin-top: 56px; }
+  .ap-block h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); }
+  .ap-block > p { margin-top: 16px; color: var(--text-soft); max-width: 62ch; }
+
+  .ap-offer { display: grid; gap: 28px; background: var(--ink); color: var(--text-inv); padding: clamp(28px, 5vw, 48px); border-radius: var(--radius); }
+  @media (min-width: 760px) { .ap-offer { grid-template-columns: 0.8fr 1.2fr; gap: 48px; } }
+  .ap-offer .label { color: var(--copper-bright); }
+  .price { font-family: var(--f-display); font-weight: 800; font-stretch: 112%; font-size: clamp(3.6rem, 9vw, 5.5rem); line-height: 1; margin-top: 12px; letter-spacing: -0.03em; }
+  .price-sub { color: var(--text-inv-soft); margin-top: 8px; font-size: 0.95rem; }
+  .ap-offer h3 { font-size: 1.05rem; font-family: var(--f-mono); font-weight: 500; text-transform: uppercase; letter-spacing: .08em; color: var(--copper-bright); }
+  .ap-h3-2 { margin-top: 24px; }
+  .ap-list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; }
+  .ap-list li { display: flex; gap: 10px; align-items: flex-start; }
+  .ap-list :global(svg) { width: 20px; height: 20px; color: var(--copper-bright); flex: none; margin-top: 3px; }
+  .ap-list-muted li { color: var(--text-inv-soft); }
+  .dash { width: 12px; height: 2px; background: var(--text-inv-soft); flex: none; margin: 12px 4px 0 4px; }
+
+  .ap-steps { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 0; border-top: 1px solid var(--line); }
+  .ap-steps li { display: flex; gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); font-weight: 500; }
+  .ap-steps span { width: 34px; height: 34px; flex: none; display: grid; place-items: center; border-radius: 50%; background: var(--paper-2); font-family: var(--f-mono); font-size: 0.85rem; color: var(--copper); }
+  .ap-note { margin-top: 16px; font-size: 0.95rem; color: var(--text-soft); }
+  .ap-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 32px; border-top: 2px solid var(--ink); }
+  .ap-cta p { font-weight: 600; max-width: 46ch; }
+</style>
