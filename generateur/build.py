@@ -437,6 +437,45 @@ $$('.rv').forEach(el=>io.observe(el));
     return appliquer_palette(page, deriver(*pal))
 
 
+# ---------------------------------------------------------------- modèles sectoriels dédiés
+import importlib.util
+MODELES = ICI / "modeles"
+PHOTOS = json.loads((MODELES / "photos.json").read_text(encoding="utf-8")) if (MODELES / "photos.json").exists() else {}
+sys.path.insert(0, str(MODELES))
+
+
+def modele(secteur):
+    f = MODELES / f"{secteur}.py"
+    if not f.exists():
+        return None
+    spec = importlib.util.spec_from_file_location(f"modele_{secteur}", f)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def donnees(p, sec, v):
+    """Données d'un prospect pour un modèle sectoriel (voir modeles/CONTRAT.md)."""
+    nom = p["nom"].strip()
+    ville, cp = lire_ville(p)
+    note = float(str(p["note"]).replace(",", ".")) if str(p.get("note") or "").strip() else None
+    avis = int(float(p["avis"])) if str(p.get("avis") or "").strip() else 0
+    commune = trouver_commune(ville, cp)
+    rayon = int(p.get("rayon_km") or sec.get("rayon_km", 25))
+    villes = carte(commune, nom, rayon)[1] if commune else [ville]
+    ph = PHOTOS.get(p["secteur"], [])
+    k = (v * 2) % len(ph) if ph else 0
+    return {
+        "nom": nom, "prenom": (p.get("prenom") or "").strip(), "ville": ville, "cp": cp,
+        "tel": tel_intl(p["telephone"]), "tel_aff": tel_aff(p["telephone"]),
+        "note": note_fr(note) if note and avis else "", "avis": avis if note else 0,
+        "rayon": rayon, "villes": villes, "v": v,
+        "maps": "https://www.google.com/maps/search/?api=1&query=" + re.sub(r"\s+", "+", f"{nom} {ville}"),
+        "adresse": (p.get("adresse") or "").strip(), "horaires": (p.get("horaires") or "").strip(),
+        "photos": ph[k:] + ph[:k],
+    }
+
+
 # ---------------------------------------------------------------- fichier de prospects
 def lire_prospects(chemin):
     if chemin.suffix.lower() == ".csv":
@@ -493,7 +532,10 @@ def main():
             p["chemin"] = f'{court}-{"".join(secrets.choice("abcdefghijkmnpqrstuvwxyz23456789") for _ in range(7))}'
         d = sortie / p["chemin"]
         d.mkdir(parents=True, exist_ok=True)
-        (d / "index.html").write_text(rendre(p, sec, int(p["variante"]) - 1), encoding="utf-8")
+        v = int(p["variante"]) - 1
+        m = modele(p["secteur"])
+        page = m.page(donnees(p, sec, v)) if m else rendre(p, sec, v)
+        (d / "index.html").write_text(page, encoding="utf-8")
         faits.append(p)
 
     vide = '<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page introuvable</title></head><body style="font-family:system-ui;padding:40px;color:#333">Page introuvable.</body></html>'
