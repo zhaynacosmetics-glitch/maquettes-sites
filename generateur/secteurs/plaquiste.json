@@ -1,0 +1,9 @@
+{
+  "metier": "Plaquiste",
+  "schema": "HomeAndConstructionBusiness",
+  "rayon_km": 25,
+  "title": "{nom} — Plaquiste à {ville}",
+  "description": "{nom}, plaquiste à {ville} : cloisons, faux plafonds, doublage, isolation, bandes et enduits. Appel direct au {tel}.",
+  "pied": "Plaquiste à {ville} : cloisons, faux plafonds, doublage, isolation, bandes et enduits.",
+  "mbar2": "Devis"
+}

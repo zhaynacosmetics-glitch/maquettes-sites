@@ -1,0 +1,123 @@
+[
+  {
+    "nom": "Maçonnerie Démo",
+    "secteur": "macon",
+    "telephone": "06 00 00 00 00",
+    "ville": "Bourg-en-Bresse",
+    "code_postal": "01000",
+    "note": 4.8,
+    "avis": 37,
+    "variante": "1",
+    "chemin": "maconnerie-demo-ecbb9dd0e7"
+  },
+  {
+    "nom": "Peinture Démo",
+    "secteur": "peintre",
+    "telephone": "06 00 00 00 00",
+    "ville": "Chambéry",
+    "code_postal": "73000",
+    "note": "",
+    "avis": "",
+    "variante": "1",
+    "chemin": "peinture-demo-ffee0433c4"
+  },
+  {
+    "nom": "Le Bistrot Démo",
+    "secteur": "restaurant",
+    "telephone": "06 00 00 00 00",
+    "ville": "Annecy",
+    "code_postal": "74000",
+    "note": 4.6,
+    "avis": 212,
+    "variante": "1",
+    "chemin": "le-bistrot-demo-26181e707a"
+  },
+  {
+    "nom": "Pizzeria Démo",
+    "secteur": "pizzeria",
+    "telephone": "06 00 00 00 00",
+    "ville": "Villeurbanne",
+    "code_postal": "69100",
+    "note": 4.4,
+    "avis": 388,
+    "variante": "1",
+    "chemin": "pizzeria-demo-7bc1650235"
+  },
+  {
+    "nom": "Boulangerie Démo",
+    "secteur": "boulangerie",
+    "telephone": "06 00 00 00 00",
+    "ville": "Grenoble",
+    "code_postal": "38000",
+    "note": 4.7,
+    "avis": 145,
+    "variante": "1",
+    "chemin": "boulangerie-demo-adc0cf4d54"
+  },
+  {
+    "nom": "Salon Démo",
+    "secteur": "coiffeur",
+    "telephone": "06 00 00 00 00",
+    "ville": "Thonon-les-Bains",
+    "code_postal": "74200",
+    "note": 4.9,
+    "avis": 64,
+    "variante": "1",
+    "chemin": "salon-demo-d92f197029"
+  },
+  {
+    "nom": "Garage Démo",
+    "secteur": "garage",
+    "telephone": "06 00 00 00 00",
+    "ville": "Bron",
+    "code_postal": "69500",
+    "note": 4.5,
+    "avis": 90,
+    "variante": "1",
+    "chemin": "garage-demo-b1e329e806"
+  },
+  {
+    "nom": "Fleurs Démo",
+    "secteur": "fleuriste",
+    "telephone": "06 00 00 00 00",
+    "ville": "Aix-les-Bains",
+    "code_postal": "73100",
+    "note": "",
+    "avis": "",
+    "variante": "1",
+    "chemin": "fleurs-demo-16e1b2c8b2"
+  },
+  {
+    "nom": "Plomberie Démo",
+    "secteur": "plombier",
+    "telephone": "06 00 00 00 00",
+    "ville": "Lyon",
+    "code_postal": "69003",
+    "note": 4.9,
+    "avis": 20,
+    "variante": "1",
+    "chemin": "plomberie-demo-5bd3976e16"
+  },
+  {
+    "nom": "Élec Démo",
+    "secteur": "electricien",
+    "telephone": "06 00 00 00 00",
+    "ville": "Lyon",
+    "code_postal": "69007",
+    "note": 5,
+    "avis": 12,
+    "variante": "1",
+    "chemin": "elec-demo-e60caf3886"
+  },
+  {
+    "nom": "Élec Démo 2",
+    "secteur": "electricien",
+    "telephone": "06 00 00 00 00",
+    "ville": "Lyon",
+    "code_postal": "69008",
+    "note": 5,
+    "avis": 8,
+    "variante": "2",
+    "chemin": "elec-demo-2-0ff9074ed9"
+  }
+]

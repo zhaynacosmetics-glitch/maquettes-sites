@@ -1,0 +1,281 @@
+{
+  "metier": "Fleuriste",
+  "schema": "Florist",
+  "icone": "flower",
+  "orbite": [
+    "bouquet",
+    "gift",
+    "pot",
+    "heart"
+  ],
+  "rayon_km": 8,
+  "title": "{nom} — Fleuriste à {ville} · Bouquets, mariages, deuil, livraison",
+  "description": "{nom}, fleuriste à {ville} : bouquets, mariages, deuil, livraison. Appelez le {tel}.",
+  "topbar": "Fleuriste à {ville}",
+  "live": "Fleuriste à {ville}",
+  "h1": [
+    [
+      "Des fleurs",
+      "pour dire",
+      "ce qui compte."
+    ],
+    [
+      "Un bouquet",
+      "fait",
+      "pour vous."
+    ],
+    [
+      "Votre fleuriste",
+      "à {ville}.",
+      "Avec le cœur."
+    ]
+  ],
+  "sous_titre": "Fleuriste à {ville} : bouquets sur mesure, plantes, mariages, deuil et livraison. Commandez en un appel.",
+  "cta2": "Commander un bouquet",
+  "preuve_lieu": "À {ville}",
+  "preuve3": "💐 Bouquets sur mesure",
+  "preuve_sans_avis": "Adresse de quartier à {ville}",
+  "tag1": [
+    "Commande",
+    "Par téléphone",
+    "phone"
+  ],
+  "tag2_sans_avis": [
+    "Commerce local",
+    "À {ville}"
+  ],
+  "nav": [
+    [
+      "services",
+      "Créations"
+    ],
+    [
+      "mesure",
+      "Sur mesure"
+    ],
+    [
+      "zone",
+      "Accès"
+    ],
+    [
+      "avis",
+      "Avis"
+    ],
+    [
+      "contact",
+      "Commander"
+    ]
+  ],
+  "rapide": {
+    "titre": "En un clic",
+    "eyebrow": "Appel direct",
+    "items": [
+      [
+        "bouquet",
+        "Commander un bouquet"
+      ],
+      [
+        "truck",
+        "Livraison"
+      ],
+      [
+        "heart",
+        "Mariage"
+      ],
+      [
+        "ribbon",
+        "Deuil"
+      ],
+      [
+        "pot",
+        "Plantes"
+      ],
+      [
+        "pin",
+        "Itinéraire",
+        "maps"
+      ]
+    ]
+  },
+  "services": {
+    "eyebrow": "Créations",
+    "h2": "Des fleurs pour <em>chaque moment</em> de la vie.",
+    "lead": "Anniversaire, naissance, amour, merci ou deuil : on compose le bouquet qu'il faut.",
+    "items": [
+      [
+        "bouquet",
+        "Bouquets",
+        "Bouquets du jour ou sur mesure, selon votre budget.",
+        true,
+        "Sur mesure"
+      ],
+      [
+        "pot",
+        "Plantes",
+        "Plantes d'intérieur et d'extérieur."
+      ],
+      [
+        "heart",
+        "Mariages",
+        "Bouquet de mariée, décoration, boutonnières."
+      ],
+      [
+        "ribbon",
+        "Deuil",
+        "Gerbes, couronnes et compositions."
+      ],
+      [
+        "truck",
+        "Livraison",
+        "On livre à {ville} et alentour."
+      ],
+      [
+        "gift",
+        "Cadeaux",
+        "Petites attentions et compositions."
+      ]
+    ]
+  },
+  "atout": {
+    "id": "mesure",
+    "eyebrow": "Sur mesure",
+    "h2": "Chaque bouquet est <em>unique.</em>",
+    "lead": "Dites-nous pour qui, pour quelle occasion et votre budget : on compose un bouquet qui fera vraiment plaisir.",
+    "points": [
+      [
+        "Fleurs fraîches",
+        "Choisies et arrivées récemment."
+      ],
+      [
+        "Conseil personnalisé",
+        "Pour trouver les bonnes fleurs."
+      ],
+      [
+        "Livraison possible",
+        "À la porte de la personne."
+      ]
+    ],
+    "cta": "Commander un bouquet",
+    "ping": "LIVRAISON"
+  },
+  "etapes": {
+    "h2": "Commander, <em>c'est simple.</em>",
+    "items": [
+      [
+        "Vous appelez",
+        "Ou envoyez-nous un SMS."
+      ],
+      [
+        "On compose",
+        "Selon l'occasion et votre budget."
+      ],
+      [
+        "On livre",
+        "Ou vous passez récupérer."
+      ],
+      [
+        "Ça fait plaisir",
+        "Le plus beau moment."
+      ]
+    ]
+  },
+  "zone": {
+    "eyebrow": "Nous trouver",
+    "h2": "À <em>{ville}</em>, tout près de chez vous.",
+    "lead": "Au cœur de {ville}, facile d'accès. Cliquez sur « Itinéraire » pour venir jusqu'à nous."
+  },
+  "pourquoi_h2": "Un fleuriste <em>attentionné.</em>",
+  "pourquoi": [
+    [
+      "★",
+      "Clients ravis",
+      "Des clients fidèles."
+    ],
+    [
+      "1",
+      "Appel suffit",
+      "Pour commander."
+    ],
+    [
+      "🚚",
+      "Livraison",
+      "À {ville} et alentour."
+    ],
+    [
+      "📍",
+      "Commerce de quartier",
+      "À {ville}, facile à trouver."
+    ]
+  ],
+  "faq": [
+    [
+      "Peut-on commander par téléphone ?",
+      "Oui, appelez le {tel}."
+    ],
+    [
+      "Livrez-vous ?",
+      "Oui, à {ville} et dans les environs."
+    ],
+    [
+      "Faites-vous les mariages ?",
+      "Oui, prenez rendez-vous pour en parler."
+    ],
+    [
+      "Où êtes-vous situés ?",
+      "À {ville}. Le lien « Itinéraire » vous guide jusqu'à nous."
+    ]
+  ],
+  "contact": {
+    "cta2": "Commander un bouquet",
+    "h2": "Un bouquet ? <em style=\"color:var(--cyan)\">On le compose.</em>",
+    "lead": "Appelez pour commander, c'est le plus simple. Vous pouvez aussi nous envoyer votre demande par SMS.",
+    "titre_form": "Commander",
+    "besoins": [
+      "Bouquet",
+      "Livraison",
+      "Mariage",
+      "Deuil",
+      "Plante"
+    ],
+    "delais": [
+      "Aujourd'hui",
+      "Demain",
+      "Plus tard"
+    ],
+    "label_delai": "Pour quand ?",
+    "label_msg": "Votre demande",
+    "exemple": "Ex. : bouquet de 40 € pour un anniversaire, livré vendredi…"
+  },
+  "pied": "Fleuriste à {ville} : bouquets, plantes, mariages, deuil, livraison.",
+  "horaires": "Horaires à confirmer<br>Appelez-nous",
+  "mbar2": "Commander",
+  "palettes": [
+    [
+      "23301f",
+      "c2457a",
+      "a8d5a2",
+      "d94f7c",
+      "fbf7f6"
+    ],
+    [
+      "1f2f2e",
+      "c4566a",
+      "f6c6b6",
+      "d9776a",
+      "faf6f3"
+    ],
+    [
+      "2c2a1e",
+      "7a8f3c",
+      "f2d17a",
+      "d9603b",
+      "f9f7ef"
+    ]
+  ],
+  "police": {
+    "nom": "DM Serif Display",
+    "google": "DM+Serif+Display:ital@0;1",
+    "secours": "Georgia,serif",
+    "css": "h1,h2,h3,.logo-txt,.why strong,.score .big,.step .n{font-weight:400!important;font-stretch:normal}.hero h1{text-transform:none;font-size:clamp(2.6rem,6vw,5.4rem)}"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "metier": "Carreleur",
+  "schema": "HomeAndConstructionBusiness",
+  "rayon_km": 25,
+  "title": "{nom} — Carreleur à {ville}",
+  "description": "{nom}, carreleur à {ville} : pose de carrelage sol et mur, faïence, salle de bain, terrasse. Appel direct au {tel}.",
+  "pied": "Carreleur à {ville} : pose de carrelage sol et mur, faïence, salle de bain, terrasse.",
+  "mbar2": "Devis"
+}

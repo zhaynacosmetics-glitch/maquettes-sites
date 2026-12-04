@@ -1,0 +1,9 @@
+{
+  "metier": "Paysagiste",
+  "schema": "LandscapingBusiness",
+  "rayon_km": 25,
+  "title": "{nom} — Paysagiste à {ville} · Création, entretien, taille, gazon, clôtures",
+  "description": "{nom}, paysagiste à {ville} : création de jardin, entretien, taille, gazon, clôtures. Appelez le {tel}.",
+  "pied": "Paysagiste à {ville} : création, entretien, taille, gazon, clôtures.",
+  "mbar2": "Devis jardin"
+}

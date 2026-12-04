@@ -1,0 +1,282 @@
+{
+  "metier": "Coiffeur",
+  "schema": "HairSalon",
+  "icone": "scissors",
+  "orbite": [
+    "comb",
+    "dryer",
+    "colordrop",
+    "razor"
+  ],
+  "rayon_km": 8,
+  "title": "{nom} — Coiffeur à {ville} · Coupe, couleur, barbe",
+  "description": "{nom}, coiffeur à {ville} : coupe, couleur, barbe. Appelez le {tel}.",
+  "topbar": "Coiffeur à {ville}",
+  "live": "Coiffeur à {ville}",
+  "h1": [
+    [
+      "Une coupe",
+      "qui vous",
+      "ressemble."
+    ],
+    [
+      "Envie",
+      "de",
+      "changement ?"
+    ],
+    [
+      "Votre salon",
+      "à {ville}.",
+      "Sur rendez-vous."
+    ]
+  ],
+  "sous_titre": "Salon de coiffure à {ville} : coupe, couleur, brushing et barbe, pour femmes, hommes et enfants. Prenez rendez-vous en un appel.",
+  "cta2": "Prendre rendez-vous",
+  "preuve_lieu": "À {ville}",
+  "preuve3": "💇 Femmes, hommes &amp; enfants",
+  "preuve_sans_avis": "Adresse de quartier à {ville}",
+  "tag1": [
+    "Rendez-vous",
+    "Par téléphone",
+    "calendar"
+  ],
+  "tag2_sans_avis": [
+    "Commerce local",
+    "À {ville}"
+  ],
+  "nav": [
+    [
+      "services",
+      "Prestations"
+    ],
+    [
+      "conseil",
+      "Conseil"
+    ],
+    [
+      "zone",
+      "Accès"
+    ],
+    [
+      "avis",
+      "Avis"
+    ],
+    [
+      "contact",
+      "Rendez-vous"
+    ]
+  ],
+  "rapide": {
+    "titre": "En un clic",
+    "eyebrow": "Appel direct",
+    "items": [
+      [
+        "calendar",
+        "Prendre rendez-vous"
+      ],
+      [
+        "scissors",
+        "Coupe"
+      ],
+      [
+        "colordrop",
+        "Couleur"
+      ],
+      [
+        "razor",
+        "Barbe"
+      ],
+      [
+        "pin",
+        "Itinéraire",
+        "maps"
+      ],
+      [
+        "clock",
+        "Horaires",
+        "contact"
+      ]
+    ]
+  },
+  "services": {
+    "eyebrow": "Prestations",
+    "h2": "Coupe, couleur, coiffage : <em>tout pour vos cheveux.</em>",
+    "lead": "Pour femmes, hommes et enfants, avec des conseils adaptés à vos cheveux et à votre style.",
+    "items": [
+      [
+        "scissors",
+        "Coupe",
+        "Femmes, hommes et enfants, avec shampooing et coiffage.",
+        true,
+        "Sur rendez-vous"
+      ],
+      [
+        "colordrop",
+        "Couleur & mèches",
+        "Coloration, mèches, balayage."
+      ],
+      [
+        "dryer",
+        "Brushing & coiffage",
+        "Pour tous les jours ou un événement."
+      ],
+      [
+        "razor",
+        "Barbe",
+        "Taille et entretien de la barbe."
+      ],
+      [
+        "child",
+        "Enfants",
+        "Une coupe rapide, sans stress."
+      ],
+      [
+        "sparkle",
+        "Soins",
+        "Soins pour des cheveux en forme."
+      ]
+    ]
+  },
+  "atout": {
+    "id": "conseil",
+    "eyebrow": "Conseil",
+    "h2": "On prend le temps <em>de vous écouter.</em>",
+    "lead": "Avant de couper, on parle de ce que vous voulez, de vos cheveux et de votre quotidien. Pour une coupe facile à coiffer chez vous.",
+    "points": [
+      [
+        "Diagnostic",
+        "On regarde la nature de vos cheveux."
+      ],
+      [
+        "Conseils sur mesure",
+        "Une coupe et une couleur qui vous vont."
+      ],
+      [
+        "Résultat soigné",
+        "Et des astuces pour la coiffer chez vous."
+      ]
+    ],
+    "cta": "Prendre rendez-vous",
+    "ping": "RDV DISPO"
+  },
+  "etapes": {
+    "h2": "Prendre rendez-vous, <em>c'est simple.</em>",
+    "items": [
+      [
+        "Vous appelez",
+        "Ou envoyez-nous un SMS."
+      ],
+      [
+        "On fixe l'heure",
+        "Selon vos disponibilités."
+      ],
+      [
+        "On vous coiffe",
+        "Dans un salon accueillant."
+      ],
+      [
+        "Vous repartez",
+        "Avec le sourire."
+      ]
+    ]
+  },
+  "zone": {
+    "eyebrow": "Nous trouver",
+    "h2": "À <em>{ville}</em>, tout près de chez vous.",
+    "lead": "Au cœur de {ville}, facile d'accès. Cliquez sur « Itinéraire » pour venir jusqu'à nous."
+  },
+  "pourquoi_h2": "Un salon où l'on se <em>sent bien.</em>",
+  "pourquoi": [
+    [
+      "3",
+      "Pour tous",
+      "Femmes, hommes et enfants."
+    ],
+    [
+      "★",
+      "Clients ravis",
+      "Des clients fidèles."
+    ],
+    [
+      "1",
+      "Appel suffit",
+      "Pour prendre rendez-vous."
+    ],
+    [
+      "✂️",
+      "Sur mesure",
+      "Une coupe qui vous ressemble."
+    ]
+  ],
+  "faq": [
+    [
+      "Faut-il prendre rendez-vous ?",
+      "C'est conseillé. Appelez le {tel}."
+    ],
+    [
+      "Coiffez-vous les enfants ?",
+      "Oui, filles et garçons."
+    ],
+    [
+      "Faites-vous la barbe ?",
+      "Oui, taille et entretien."
+    ],
+    [
+      "Où êtes-vous situés ?",
+      "À {ville}. Le lien « Itinéraire » vous guide jusqu'à nous."
+    ]
+  ],
+  "contact": {
+    "cta2": "Prendre rendez-vous",
+    "h2": "Un rendez-vous ? <em style=\"color:var(--cyan)\">C'est facile.</em>",
+    "lead": "Appelez pour prendre rendez-vous, c'est le plus rapide. Vous pouvez aussi nous envoyer votre demande par SMS.",
+    "titre_form": "Prendre rendez-vous",
+    "besoins": [
+      "Coupe",
+      "Couleur",
+      "Brushing",
+      "Barbe",
+      "Enfant"
+    ],
+    "delais": [
+      "Aujourd'hui",
+      "Cette semaine",
+      "Plus tard"
+    ],
+    "label_delai": "Quand ?",
+    "label_msg": "Précisions",
+    "exemple": "Ex. : coupe + couleur, plutôt mardi après-midi…"
+  },
+  "pied": "Coiffeur à {ville} : coupe, couleur, brushing, barbe.",
+  "horaires": "Horaires à confirmer<br>Sur rendez-vous",
+  "mbar2": "Rendez-vous",
+  "palettes": [
+    [
+      "1c1a1f",
+      "b3855d",
+      "e9c8b0",
+      "c8475c",
+      "faf7f5"
+    ],
+    [
+      "16181d",
+      "4b6a88",
+      "d8c3a5",
+      "9e3b55",
+      "f6f6f4"
+    ],
+    [
+      "2a1f2d",
+      "a05a7a",
+      "f0c4d4",
+      "d1495b",
+      "fbf6f8"
+    ]
+  ],
+  "police": {
+    "nom": "Playfair Display",
+    "google": "Playfair+Display:ital,wght@0,600..900;1,600..900",
+    "secours": "Georgia,serif",
+    "css": "h1,h2,h3,.logo-txt{font-stretch:normal}.hero h1{text-transform:none;font-size:clamp(2.6rem,6vw,5.4rem)}"
+  }
+}

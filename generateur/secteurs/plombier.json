@@ -1,0 +1,282 @@
+{
+  "metier": "Plombier",
+  "schema": "Plumber",
+  "icone": "tap",
+  "orbite": [
+    "leak",
+    "hot",
+    "bath",
+    "drain"
+  ],
+  "art": "plombier",
+  "rayon_km": 25,
+  "title": "{nom} — Plombier à {ville} · Dépannage, fuite, débouchage, chauffe-eau",
+  "description": "{nom}, plombier à {ville} : dépannage, recherche de fuite, débouchage, chauffe-eau, salle de bain. Appelez le {tel}.",
+  "topbar": "Plombier à {ville} et alentours · dépannage rapide",
+  "live": "Plombier à {ville} · appel direct",
+  "h1": [
+    [
+      "Fuite ? Panne ?",
+      "On arrive.",
+      "Vite."
+    ],
+    [
+      "Une fuite ?",
+      "Un appel",
+      "et c'est réglé."
+    ],
+    [
+      "Votre plombier",
+      "à {ville}.",
+      "Rapide."
+    ]
+  ],
+  "sous_titre": "Plombier à {ville} et dans les environs : dépannage, recherche de fuite, débouchage, chauffe-eau et salle de bain.",
+  "cta2": "Demander un devis",
+  "preuve_lieu": "Basé à {ville}",
+  "preuve3": "🛠️ Particuliers &amp; professionnels",
+  "preuve_sans_avis": "Artisan plombier de confiance",
+  "tag1": [
+    "Dépannage rapide",
+    "On décroche vite",
+    "clock"
+  ],
+  "tag2_sans_avis": [
+    "Artisan local",
+    "À {ville}"
+  ],
+  "nav": [
+    [
+      "services",
+      "Services"
+    ],
+    [
+      "fuite",
+      "Recherche de fuite"
+    ],
+    [
+      "zone",
+      "Zone"
+    ],
+    [
+      "avis",
+      "Avis"
+    ],
+    [
+      "contact",
+      "Devis"
+    ]
+  ],
+  "rapide": {
+    "titre": "Votre problème en un clic",
+    "eyebrow": "Appel direct",
+    "items": [
+      [
+        "leak",
+        "Fuite d'eau"
+      ],
+      [
+        "wc",
+        "WC bouché"
+      ],
+      [
+        "hot",
+        "Plus d'eau chaude"
+      ],
+      [
+        "drain",
+        "Canalisation bouchée"
+      ],
+      [
+        "boiler",
+        "Panne de chaudière"
+      ],
+      [
+        "flood",
+        "Dégât des eaux"
+      ]
+    ]
+  },
+  "services": {
+    "eyebrow": "Nos services",
+    "h2": "Tout ce qui touche à <em>l'eau</em>, du dépannage à la rénovation.",
+    "lead": "Un seul interlocuteur pour l'urgence comme pour les travaux planifiés, chez les particuliers comme chez les professionnels.",
+    "items": [
+      [
+        "leak",
+        "Dépannage plomberie",
+        "Fuite, rupture de canalisation, plus d'eau, chauffe-eau en panne : on intervient rapidement.",
+        true,
+        "Rapide"
+      ],
+      [
+        "cam",
+        "Recherche de fuite",
+        "Localisation de la fuite, inspection des canalisations, puis réparation."
+      ],
+      [
+        "drain",
+        "Débouchage",
+        "Évier, WC, douche, canalisations : on débouche et on vérifie l'état des conduites."
+      ],
+      [
+        "hot",
+        "Chauffe-eau",
+        "Réparation, remplacement et installation de chauffe-eau et ballons."
+      ],
+      [
+        "bath",
+        "Salle de bain",
+        "Rénovation, douche à l'italienne, pose de sanitaires et de robinetterie."
+      ],
+      [
+        "wc",
+        "Sanitaires & WC",
+        "Réparation et remplacement de WC, chasse d'eau, lavabos, mitigeurs."
+      ],
+      [
+        "tap",
+        "Robinetterie",
+        "Fuite au robinet, mitigeur qui goutte, remplacement de joints et de cartouches."
+      ],
+      [
+        "radiator",
+        "Chauffage",
+        "Radiateurs, circuits de chauffage, purge et petits dépannages."
+      ]
+    ]
+  },
+  "atout": {
+    "id": "fuite",
+    "eyebrow": "Recherche de fuite",
+    "h2": "On trouve la fuite <em>avant</em> qu'elle ne fasse des dégâts.",
+    "lead": "Compteur qui tourne tout seul, tache au plafond, facture d'eau qui s'envole ? Une fuite cachée peut abîmer murs et plafonds pendant des semaines. On la localise, puis on la répare.",
+    "points": [
+      [
+        "Diagnostic sur place",
+        "On cherche l'origine du problème avant de toucher à quoi que ce soit."
+      ],
+      [
+        "Localisation précise",
+        "On trouve le point exact de la fuite pour limiter l'ouverture des murs et des sols."
+      ],
+      [
+        "Réparation dans la foulée",
+        "Canalisation, raccord, robinetterie, chauffe-eau : on répare tout de suite."
+      ]
+    ],
+    "cta": "J'ai une fuite, j'appelle",
+    "ping": "FUITE ICI"
+  },
+  "etapes": {
+    "h2": "Un appel, et on s'occupe <em>de tout.</em>",
+    "items": [
+      [
+        "Vous appelez",
+        "Décrivez-nous le problème au téléphone."
+      ],
+      [
+        "On se déplace",
+        "Un plombier vient chez vous, à {ville} et dans les environs."
+      ],
+      [
+        "Diagnostic clair",
+        "On vous explique la panne et le prix avant de commencer."
+      ],
+      [
+        "C'est réparé",
+        "Intervention propre, installation vérifiée."
+      ]
+    ]
+  },
+  "zone": {
+    "eyebrow": "Zone d'intervention",
+    "h2": "{ville} et <em>{rayon} km</em> autour.",
+    "lead": "Basé à {ville}, {nom} intervient dans toutes les communes voisines."
+  },
+  "pourquoi_h2": "Un artisan local, <em>joignable facilement.</em>",
+  "pourquoi": [
+    [
+      "1",
+      "Seul interlocuteur",
+      "Vous parlez directement à l'artisan qui intervient chez vous."
+    ],
+    [
+      "★",
+      "Clients satisfaits",
+      "Des clients qui recommandent notre travail."
+    ],
+    [
+      "{rayon} km",
+      "Artisan du coin",
+      "Basé à {ville}, on arrive vite chez vous."
+    ],
+    [
+      "☎",
+      "Joignable",
+      "Un numéro direct : {tel}."
+    ]
+  ],
+  "faq": [
+    [
+      "Intervenez-vous rapidement ?",
+      "Oui. Appelez le {tel} : on vous dit tout de suite quand on peut passer."
+    ],
+    [
+      "Dans quelles communes vous déplacez-vous ?",
+      "À {ville} et dans un rayon d'environ {rayon} km."
+    ],
+    [
+      "J'ai de l'eau qui coule, que faire en attendant ?",
+      "Coupez l'arrivée d'eau générale (souvent près du compteur), coupez l'électricité si l'eau approche des prises, épongez et placez une bassine sous la fuite. Puis appelez-nous."
+    ],
+    [
+      "Faites-vous des devis ?",
+      "Oui, pour un chauffe-eau, une salle de bain ou tout autre travaux. Remplissez le formulaire ou appelez-nous."
+    ]
+  ],
+  "contact": {
+    "h2": "Un problème ? <em style=\"color:var(--cyan)\">Parlons-en.</em>",
+    "lead": "Pour une urgence, appelez directement : c'est le plus rapide. Pour un devis, envoyez-nous votre demande par SMS en 30 secondes.",
+    "titre_form": "Demande de devis",
+    "besoins": [
+      "Fuite",
+      "Débouchage",
+      "Chauffe-eau",
+      "Salle de bain",
+      "Autre"
+    ],
+    "label_msg": "Décrivez le problème",
+    "exemple": "Ex. : le ballon d'eau chaude ne chauffe plus depuis hier…"
+  },
+  "pied": "Plombier à {ville} : dépannage, recherche de fuite, débouchage, chauffe-eau, salle de bain.",
+  "horaires": "Du lundi au samedi<br>Appelez pour une urgence",
+  "mbar2": "Devis",
+  "palettes": [
+    [
+      "0a1a33",
+      "1557ff",
+      "22c3ee",
+      "ff6a1a",
+      "f3f7fc"
+    ],
+    [
+      "0b2530",
+      "0b7fa3",
+      "4fd6e8",
+      "ff6a1a",
+      "f2f8fa"
+    ],
+    [
+      "101b2d",
+      "2747c9",
+      "7cc4ff",
+      "f25c05",
+      "f4f6fb"
+    ]
+  ],
+  "police": {
+    "nom": "Archivo",
+    "google": "Archivo:wdth,wght@75..125,500..900"
+  }
+}

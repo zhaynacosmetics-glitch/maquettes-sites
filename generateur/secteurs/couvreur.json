@@ -1,0 +1,9 @@
+{
+  "metier": "Couvreur",
+  "schema": "RoofingContractor",
+  "rayon_km": 25,
+  "title": "{nom} — Couvreur à {ville}",
+  "description": "{nom}, couvreur à {ville} : réparation et rénovation de toiture, zinguerie, démoussage, urgence fuite. Appel direct au {tel}.",
+  "pied": "Couvreur à {ville} : réparation et rénovation de toiture, zinguerie, démoussage, urgence fuite.",
+  "mbar2": "Devis"
+}
