@@ -1,0 +1,9 @@
+{
+  "metier": "Serrurier",
+  "schema": "Locksmith",
+  "rayon_km": 25,
+  "title": "{nom} — Serrurier à {ville}",
+  "description": "{nom}, serrurier à {ville} : ouverture de porte, changement de serrure, blindage, dépannage. Appel direct au {tel}.",
+  "pied": "Serrurier à {ville} : ouverture de porte, changement de serrure, blindage, dépannage.",
+  "mbar2": "Devis"
+}

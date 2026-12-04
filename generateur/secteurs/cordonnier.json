@@ -1,0 +1,9 @@
+{
+  "metier": "Cordonnier",
+  "schema": "ShoeRepair",
+  "rayon_km": 10,
+  "title": "{nom} — Cordonnier à {ville} · Talons, semelles, clés, cuir",
+  "description": "{nom}, cordonnerie à {ville} : talons, semelles, reproduction de clés, travaux sur cuir, entretien. Appelez le {tel}.",
+  "pied": "Cordonnerie à {ville} : talons, semelles, clés, cuir, entretien.",
+  "mbar2": "Horaires"
+}

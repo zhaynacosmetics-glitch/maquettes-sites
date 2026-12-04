@@ -38,3 +38,27 @@ Chaque secteur a une identité qui ne doit ressembler ni au plombier GSH ni aux 
 9. **Fleuriste — « Botanique ».** Vert sauge, rose poudré, crème, terracotta. Typo : Cormorant (italique)
    + Jost. Formes organiques (blobs, arches), galerie en mosaïque, occasions (mariage, deuil,
    anniversaire, entreprise) en cartes douces, CTA Commander un bouquet / Appeler. Délicat et lumineux.
+
+# Vague 2 (métiers ajoutés le 04/12)
+
+10. **Couvreur — « Ligne de faîtage ».** Ardoise bleu-gris, zinc, tuile rouge en accent. Typo : Archivo Expanded ou
+    Unbounded (titres larges) + Public Sans. Formes en pente (sections découpées en diagonale comme des pans de toit),
+    hero photo de toiture en hauteur, services en « rangées de tuiles » qui se chevauchent. CTA Devis / Urgence fuite.
+11. **Serrurier — « Coffre-fort ».** Noir profond, laiton/or mat, acier. Typo : IBM Plex Sans Condensed + IBM Plex Mono.
+    Ambiance sécurité sobre : cadres à rivets, motif de clé, gros bouton d'urgence « Porte claquée ? Appelez ».
+    Services comme des étiquettes de clés numérotées.
+12. **Carreleur — « Calepinage ».** Blanc et terrazzo, joints fins, accents vert d'eau et terracotta. Typo : Syne + Inter.
+    La page est une grille de carreaux (sections posées sur un quadrillage visible), mosaïque de motifs en CSS
+    (damier, chevrons, hexagones) pour les types de pose.
+13. **Plaquiste — « Plan d'architecte ».** Blanc plâtre, gris graphite, bleu de traçage. Typo : Manrope + Space Mono.
+    Traits de cote, hachures, coupes de cloison en SVG, layout minimal et aéré. Services = « lots » numérotés
+    (cloisons, faux plafonds, isolation, doublage, bandes et enduits).
+14. **Menuisier — « Établi ».** Chêne clair, noyer, crème, vert sapin. Typo : Newsreader (serif) + Work Sans. Veinage du
+    bois discret en fond, coupes d'assemblage (tenon/mortaise) en SVG, composition éditoriale chaleureuse, galerie
+    en bandeau. Services : sur-mesure, portes, fenêtres, escaliers, placards, agencement.
+15. **Paysagiste — « Carnet de jardin ».** Vert profond, mousse, lin, terre. Typo : Gloock ou Lora + Figtree. Grandes
+    photos immersives, feuilles en SVG, saisons (printemps, été, automne, hiver) comme fil conducteur,
+    services création / entretien / taille / gazon / clôtures.
+16. **Cordonnier — « Atelier cuir ».** Cuir fauve, crème, bleu nuit, coutures pointillées (border dashed) en motif.
+    Typo : Abril Fatface ou Rozha One + Karla. Ticket de dépôt en guise de formulaire, services réparation talons,
+    semelles, clés, cuir, entretien. Horaires très visibles. Commerce de proximité, chaleureux.

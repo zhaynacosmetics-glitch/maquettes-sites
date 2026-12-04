@@ -1,0 +1,9 @@
+{
+  "metier": "Menuisier",
+  "schema": "HomeAndConstructionBusiness",
+  "rayon_km": 25,
+  "title": "{nom} — Menuisier à {ville} · Sur-mesure, portes, fenêtres, escaliers",
+  "description": "{nom}, menuisier à {ville} : sur-mesure, portes, fenêtres, escaliers, placards, agencement. Appelez le {tel}.",
+  "pied": "Menuisier à {ville} : sur-mesure, portes, fenêtres, escaliers, placards, agencement.",
+  "mbar2": "Devis"
+}

@@ -444,7 +444,11 @@ PHOTOS = json.loads((MODELES / "photos.json").read_text(encoding="utf-8")) if (M
 sys.path.insert(0, str(MODELES))
 
 
+ALIAS = {"chauffagiste": "plombier", "plombier-chauffagiste": "plombier"}
+
+
 def modele(secteur):
+    secteur = ALIAS.get(secteur, secteur)
     f = MODELES / f"{secteur}.py"
     if not f.exists():
         return None
@@ -522,7 +526,7 @@ def main():
     for p in prospects:
         if str(p.get("ne_pas_contacter", "")).lower() in ("1", "oui", "true", "yes"):
             continue
-        sec = SECTEURS.get(p.get("secteur", ""))
+        sec = SECTEURS.get(ALIAS.get(p.get("secteur", ""), p.get("secteur", "")))
         if not sec:
             erreurs.append(f'{p.get("nom")} : secteur inconnu « {p.get("secteur")} »')
             continue
