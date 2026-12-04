@@ -132,7 +132,7 @@ h2{font-weight:700;font-size:clamp(2rem,7vw,3.6rem);line-height:1;letter-spacing
 .tags li::before{content:"";position:absolute;left:4px;top:50%;width:62px;height:30px;margin-top:-15px;border:3px solid var(--st);border-radius:50%;z-index:2;clip-path:inset(0 50% 0 0)}
 .tag{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;position:relative;z-index:1;padding:20px 22px 22px 56px;text-decoration:none;background:var(--br);color:var(--onb);
  clip-path:polygon(34px 0,100% 0,100% 100%,34px 100%,0 calc(100% - 26px),0 26px);transform-origin:0 50%;transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
-.tags li:nth-child(3n+2) .tag{background:var(--st);color:#0d0d0e}
+.tags li:nth-child(3n+2) .tag{background:var(--st);color:#0d0d0e}.v1 .tags li:nth-child(3n+2) .tag{color:#fff}
 .tags li:nth-child(3n) .tag{background:var(--ink);color:var(--bg)}
 .tag::before{content:"";position:absolute;left:18px;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 2px rgba(0,0,0,.25)}
 .tag .n{grid-row:1/3;font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:15px;padding-top:4px;opacity:.85}
