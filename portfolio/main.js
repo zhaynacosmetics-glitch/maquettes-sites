@@ -245,7 +245,7 @@ if (matchMedia('(hover:hover) and (pointer:fine)').matches && !reduce) {
 /* ---------- CAROUSELS (vrais écrans) ---------- */
 document.querySelectorAll('.carousel').forEach(root => {
   const items = JSON.parse(root.dataset.items);
-  const kind = root.dataset.kind === 'phone' ? 'c-phone' : root.dataset.kind === 'wide' ? 'c-wide' : 'c-sheet';
+  const kind = root.dataset.kind === 'phone' ? 'c-phone' : root.dataset.kind === 'wide' ? 'c-wide' : root.dataset.kind === 'post' ? 'c-post' : 'c-sheet';
   const wide = kind === 'c-wide';
   const n = items.length;
   root.innerHTML = `<div class="c-stage" role="group" aria-roledescription="carrousel" aria-label="Écrans de ${root.dataset.label}"></div>
