@@ -245,7 +245,8 @@ if (matchMedia('(hover:hover) and (pointer:fine)').matches && !reduce) {
 /* ---------- CAROUSELS (vrais écrans) ---------- */
 document.querySelectorAll('.carousel').forEach(root => {
   const items = JSON.parse(root.dataset.items);
-  const kind = root.dataset.kind === 'phone' ? 'c-phone' : 'c-sheet';
+  const kind = root.dataset.kind === 'phone' ? 'c-phone' : root.dataset.kind === 'wide' ? 'c-wide' : 'c-sheet';
+  const wide = kind === 'c-wide';
   const n = items.length;
   root.innerHTML = `<div class="c-stage" role="group" aria-roledescription="carrousel" aria-label="Écrans de ${root.dataset.label}"></div>
     <div class="c-cap mono" aria-live="polite"></div>
@@ -266,11 +267,17 @@ document.querySelectorAll('.carousel').forEach(root => {
   const DUR = 3800;
   function render() {
     const narrow = stage.clientWidth < 560;
-    const gap = narrow ? stage.clientWidth * 0.36 : Math.min(stage.clientWidth * 0.26, 210);
+    let gap = narrow ? stage.clientWidth * 0.36 : Math.min(stage.clientWidth * 0.26, 210);
+    if (wide) {
+      const w = Math.min(stage.clientWidth * (narrow ? 0.9 : 0.74), 980), h = Math.round(w * 9 / 16);
+      slides.forEach(s => { s.style.setProperty('--sw', w + 'px'); s.style.setProperty('--sh', h + 'px'); });
+      stage.style.height = (h + 50) + 'px';
+      gap = narrow ? w * 0.55 : w * 0.42;
+    }
     slides.forEach((s, i) => {
       let o = i - cur; if (o > n / 2) o -= n; if (o < -n / 2) o += n;
       const a = Math.abs(o);
-      s.style.transform = `translateX(${o * gap}px) translateZ(${-a * 170}px) rotateY(${-o * 32}deg) scale(${1 - a * 0.06})`;
+      s.style.transform = `translateX(${o * gap}px) translateZ(${-a * (wide ? 260 : 170)}px) rotateY(${-o * (wide ? 38 : 32)}deg) scale(${1 - a * 0.06})`;
       s.style.opacity = a > 2 ? 0 : a === 2 ? 0.35 : a === 1 ? 0.75 : 1;
       s.style.filter = a ? `brightness(${0.55 - a * 0.08}) saturate(.8)` : 'none';
       s.style.zIndex = 10 - a;
