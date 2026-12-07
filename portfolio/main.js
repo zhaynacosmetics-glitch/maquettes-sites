@@ -241,3 +241,70 @@ if (matchMedia('(hover:hover) and (pointer:fine)').matches && !reduce) {
     el.addEventListener('pointerleave', () => { el.style.transform = ''; });
   });
 }
+
+/* ---------- CAROUSELS (vrais écrans) ---------- */
+document.querySelectorAll('.carousel').forEach(root => {
+  const items = JSON.parse(root.dataset.items);
+  const kind = root.dataset.kind === 'phone' ? 'c-phone' : 'c-sheet';
+  const n = items.length;
+  root.innerHTML = `<div class="c-stage" role="group" aria-roledescription="carrousel" aria-label="Écrans de ${root.dataset.label}"></div>
+    <div class="c-cap mono" aria-live="polite"></div>
+    <div class="c-ui"><button class="c-btn c-prev" aria-label="Écran précédent">←</button><div class="c-dots"></div><button class="c-btn c-next" aria-label="Écran suivant">→</button></div>`;
+  const stage = root.querySelector('.c-stage'), dots = root.querySelector('.c-dots'), cap = root.querySelector('.c-cap');
+  const slides = items.map(([src, label], i) => {
+    const s = document.createElement('div');
+    s.className = 'c-slide ' + kind;
+    s.innerHTML = `<img src="${src}" alt="${root.dataset.label} : ${label}" loading="${i < 3 ? 'eager' : 'lazy'}" decoding="async" draggable="false">`;
+    s.addEventListener('click', () => { if (!moved) go(i); });
+    stage.appendChild(s);
+    const d = document.createElement('button'); d.setAttribute('aria-label', 'Écran ' + (i + 1)); d.addEventListener('click', () => go(i)); dots.appendChild(d);
+    return s;
+  });
+  const prog = document.createElement('div'); prog.className = 'c-progress'; prog.innerHTML = '<i></i>'; stage.appendChild(prog);
+  const bar = prog.firstChild;
+  let cur = 0, timer = null, hover = false, inView = false;
+  const DUR = 3800;
+  function render() {
+    const narrow = stage.clientWidth < 560;
+    const gap = narrow ? stage.clientWidth * 0.36 : Math.min(stage.clientWidth * 0.26, 210);
+    slides.forEach((s, i) => {
+      let o = i - cur; if (o > n / 2) o -= n; if (o < -n / 2) o += n;
+      const a = Math.abs(o);
+      s.style.transform = `translateX(${o * gap}px) translateZ(${-a * 170}px) rotateY(${-o * 32}deg) scale(${1 - a * 0.06})`;
+      s.style.opacity = a > 2 ? 0 : a === 2 ? 0.35 : a === 1 ? 0.75 : 1;
+      s.style.filter = a ? `brightness(${0.55 - a * 0.08}) saturate(.8)` : 'none';
+      s.style.zIndex = 10 - a;
+      s.style.pointerEvents = a > 1 ? 'none' : 'auto';
+      s.classList.toggle('is-active', a === 0);
+      s.setAttribute('aria-hidden', a ? 'true' : 'false');
+    });
+    [...dots.children].forEach((d, i) => d.classList.toggle('on', i === cur));
+    cap.innerHTML = `<b>${String(cur + 1).padStart(2, '0')}</b> / ${String(n).padStart(2, '0')} · ${items[cur][1]}`;
+  }
+  function go(i) { cur = (i + n) % n; render(); restart(); }
+  function restart() {
+    clearTimeout(timer); bar.classList.remove('run'); void bar.offsetWidth;
+    if (reduce || hover || !inView) return;
+    bar.style.setProperty('--dur', DUR + 'ms'); bar.classList.add('run');
+    timer = setTimeout(() => go(cur + 1), DUR);
+  }
+  root.querySelector('.c-prev').addEventListener('click', () => go(cur - 1));
+  root.querySelector('.c-next').addEventListener('click', () => go(cur + 1));
+  root.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { hover = true; restart(); } });
+  root.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') { hover = false; restart(); } });
+  root.tabIndex = 0;
+  root.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') go(cur - 1); if (e.key === 'ArrowRight') go(cur + 1); });
+  // swipe / drag
+  let sx = 0, sy = 0, down = false, moved = false;
+  stage.addEventListener('pointerdown', e => { down = true; moved = false; sx = e.clientX; sy = e.clientY; });
+  addEventListener('pointermove', e => { if (down && Math.abs(e.clientX - sx) > 8 && Math.abs(e.clientX - sx) > Math.abs(e.clientY - sy)) moved = true; });
+  addEventListener('pointerup', e => {
+    if (!down) return; down = false;
+    const dx = e.clientX - sx;
+    if (moved && Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1));
+    setTimeout(() => { moved = false; }, 0);
+  });
+  new IntersectionObserver(es => { inView = es[0].isIntersecting; restart(); }, { threshold: .35 }).observe(root);
+  addEventListener('resize', render);
+  render();
+});
